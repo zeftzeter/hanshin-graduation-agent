@@ -1,5 +1,26 @@
 # 시연 순서
 
+[YouTube 합본 영상 — 14분 1초](https://www.youtube.com/watch?v=_WT6GeKu6Yo) · [소스코드](https://github.com/zeftzeter/hanshin-graduation-agent) · [프로젝트 소개](https://zeftzeter.github.io/hanshin-graduation-agent/)
+
+두 실제 녹화를 합쳤으며, 긴 대기·정지 구간 일부를 생략하고 본문은 1.25배속으로 편집했습니다. 실제 실행 소요시간을 나타내는 영상은 아닙니다. 원본의 질문·조회·답변·검토 순서를 유지했습니다. A의 개인 입력은 공개 저장소에 포함하지 않습니다.
+
+## 영상 챕터
+
+- [00:00 프로젝트 소개 · 실행 환경](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=0s)
+- [00:21 A: 실제자료·인정 가정과 졸업계획](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=21s)
+- [01:45 B: 남은 필수과목](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=105s)
+- [02:39 C: 조기졸업](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=159s)
+- [04:13 같은 질문의 중립 응대](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=253s)
+- [04:54 불안 표현 추가](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=294s)
+- [05:25 분노 표현 추가](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=325s)
+- [06:02 시스템 점수 220→300 변경](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=362s)
+- [06:39 첫 시연 검증](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=399s)
+- [06:52 B·D 연속 대화](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=412s)
+- [09:58 B: 상담 요청과 메모](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=598s)
+- [10:24 D: 학과별 기준·항의 응대](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=624s)
+- [12:48 D: 이해·감사](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=768s)
+- [13:46 연속 대화 검증·코드 안내](https://www.youtube.com/watch?v=_WT6GeKu6Yo&t=826s)
+
 실제 AI를 사용하는 기본 시연은 본인의 키와 모델 권한이 필요합니다. 공개 홈페이지는 소개 자료이고, 에이전트는 로컬 터미널에서 실행합니다.
 
 ## 1. 감정 표현과 시스템 정보 변경
