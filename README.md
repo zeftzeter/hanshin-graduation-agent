@@ -4,7 +4,7 @@
 
 학생의 질문에서 상황과 감정 표현을 살피고, 적용 규정과 이수내역을 확인해 부족한 항목과 다음 절차를 안내합니다. 수업의 `ch9_starter`를 졸업 상담 주제로 확장한 기말 프로젝트입니다.
 
-[프로젝트 소개 페이지](https://zeftzeter.github.io/hanshin-graduation-agent/) · [시연 순서](docs/DEMO.md) · [검증과 한계](docs/VALIDATION.md) · [관련 연구](docs/REFERENCES.md)
+[시연 영상](https://www.youtube.com/watch?v=_WT6GeKu6Yo) · [프로젝트 소개 페이지](https://zeftzeter.github.io/hanshin-graduation-agent/) · [시연 순서](docs/DEMO.md) · [검증과 한계](docs/VALIDATION.md) · [관련 연구](docs/REFERENCES.md)
 
 > 학교의 공식 서비스나 최종 졸업 판정 시스템이 아닙니다. 공개본은 가상학생을 사용하며, 담당자 안내는 로컬 문의처·메모 준비 기능입니다. 실제 학교 접수·전화 연결·예약·발송은 수행하지 않습니다.
 
@@ -69,6 +69,10 @@ Copy-Item .env.example .env
 ```
 
 ## 기말 시연
+
+[YouTube 합본 시연 — 14분 1초](https://www.youtube.com/watch?v=_WT6GeKu6Yo)
+
+A·B·C 사례, 같은 질문의 감정 비교, 시스템 점수 변경, B·D 연속 대화를 담았습니다. 긴 대기·정지 구간을 일부 생략했고 본문은 1.25배속으로 편집했습니다. 실제 실행 소요시간을 나타내지 않으며, 원래 질문·조회·답변·검토 순서는 유지했습니다. 영상에는 개인 입력을 공개하지 않는 A의 요약 시연이 포함되며, 공개 저장소에서는 가상 B·C·D로 재현합니다.
 
 ```powershell
 # 같은 질문: 중립 → 불안 → 분노 → 같은 학생의 시스템 점수 변경
