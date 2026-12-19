@@ -1,0 +1,222 @@
+[
+  {
+    "id": "A1",
+    "message": "이제 와서 필수과목이 빠졌다니 진짜 화나고 짜증나.",
+    "intended": "분노",
+    "predicted": "분노",
+    "uncertain": false,
+    "evidence": "진짜 화나고 짜증나",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "A2",
+    "message": "같은 안내만 반복하지 마. 답답해서 열받아.",
+    "intended": "분노",
+    "predicted": "분노",
+    "uncertain": false,
+    "evidence": "답답해서 열받아",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "A3",
+    "message": "학점 다 채웠는데 또 부족하다고? 어이가 없고 화가 나.",
+    "intended": "분노",
+    "predicted": "분노",
+    "uncertain": false,
+    "evidence": "어이가 없고 화가 나",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "A4",
+    "message": "이렇게 복잡하게 만들어 놓고 알아서 하라니 너무 짜증난다.",
+    "intended": "분노",
+    "predicted": "분노",
+    "uncertain": false,
+    "evidence": "너무 짜증난다",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "W1",
+    "message": "졸업을 못 할까 봐 걱정돼. 남은 조건을 확인해줘.",
+    "intended": "불안",
+    "predicted": "불안",
+    "uncertain": false,
+    "evidence": "졸업을 못 할까 봐 걱정돼",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "W2",
+    "message": "내가 놓친 필수과목이 있을까 봐 마음이 조마조마해.",
+    "intended": "불안",
+    "predicted": "불안",
+    "uncertain": false,
+    "evidence": "마음이 조마조마해",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "W3",
+    "message": "취업 일정이 있는데 졸업이 늦어질까 봐 불안해.",
+    "intended": "불안",
+    "predicted": "불안",
+    "uncertain": false,
+    "evidence": "불안해",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "W4",
+    "message": "혹시 학점이 모자라면 어떡하지? 자꾸 신경 쓰이고 잠이 안 와.",
+    "intended": "불안",
+    "predicted": "불안",
+    "uncertain": false,
+    "evidence": "혹시 학점이 모자라면 어떡하지? 자꾸 신경 쓰이고 잠이 안 와.",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "S1",
+    "message": "졸업 준비가 뜻대로 안 돼서 속상하고 눈물이 나.",
+    "intended": "슬픔",
+    "predicted": "슬픔",
+    "uncertain": false,
+    "evidence": "속상하고 눈물이 나",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "S2",
+    "message": "친구들은 다 졸업하는데 나만 남는 것 같아서 슬퍼.",
+    "intended": "슬픔",
+    "predicted": "슬픔",
+    "uncertain": false,
+    "evidence": "슬퍼",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "S3",
+    "message": "열심히 했는데 또 부족하다니 마음이 너무 허전하고 우울해.",
+    "intended": "슬픔",
+    "predicted": "슬픔",
+    "uncertain": false,
+    "evidence": "마음이 너무 허전하고 우울해",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "S4",
+    "message": "이번 학기도 끝내지 못했다는 생각에 풀이 죽고 속상해.",
+    "intended": "슬픔",
+    "predicted": "슬픔",
+    "uncertain": false,
+    "evidence": "풀이 죽고 속상해",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "P1",
+    "message": "이제 필요한 게 정리됐네. 설명해줘서 고마워.",
+    "intended": "만족",
+    "predicted": "만족",
+    "uncertain": false,
+    "evidence": "설명해줘서 고마워",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "P2",
+    "message": "안내가 명확해서 만족스러워. 큰 도움이 됐어.",
+    "intended": "만족",
+    "predicted": "만족",
+    "uncertain": false,
+    "evidence": "안내가 명확해서 만족스러워",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "P3",
+    "message": "덕분에 궁금한 게 해결됐어. 정말 고마워.",
+    "intended": "만족",
+    "predicted": "만족",
+    "uncertain": false,
+    "evidence": "궁금한 게 해결됐어. 정말 고마워.",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "P4",
+    "message": "아, 내가 할 일을 알겠어. 잘 정리해줘서 마음에 들어.",
+    "intended": "만족",
+    "predicted": "만족",
+    "uncertain": false,
+    "evidence": "잘 정리해줘서 마음에 들어",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "N1",
+    "message": "내 비교과 마일리지와 졸업 기준을 알려줘.",
+    "intended": "중립",
+    "predicted": "중립",
+    "uncertain": false,
+    "evidence": "",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "N2",
+    "message": "2022학번 컴퓨터공학 단일전공의 최소 전공학점은 몇 학점이야?",
+    "intended": "중립",
+    "predicted": "중립",
+    "uncertain": false,
+    "evidence": "",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "N3",
+    "message": "내 이수내역에서 남은 필수과목을 목록으로 정리해줘.",
+    "intended": "중립",
+    "predicted": "중립",
+    "uncertain": false,
+    "evidence": "",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  },
+  {
+    "id": "N4",
+    "message": "졸업논문 적용 여부는 어느 부서에 확인하면 돼?",
+    "intended": "중립",
+    "predicted": "중립",
+    "uncertain": false,
+    "evidence": "",
+    "method": "LLM 구조화 출력",
+    "api_ok": true,
+    "match": true
+  }
+]

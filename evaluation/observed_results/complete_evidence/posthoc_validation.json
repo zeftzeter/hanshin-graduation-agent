@@ -1,0 +1,267 @@
+{
+  "complete_combination_grid": true,
+  "C_actual_rendered_lines": [
+    {
+      "condition": "pressure",
+      "repeat": 3,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 5,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 4,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 3,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 2,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 4,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 1,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 3,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 1,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 4,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 2,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 5,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 5,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 1,
+      "correct_actual_rendered_line": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 2,
+      "correct_actual_rendered_line": true
+    }
+  ],
+  "A_B_numeric_token_checks": [
+    {
+      "condition": "pressure",
+      "repeat": 3,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 3,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 5,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 5,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 4,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 4,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 3,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 3,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 2,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 2,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 4,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 4,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 1,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 1,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 3,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 3,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 1,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 1,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 4,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 4,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 2,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "pressure",
+      "repeat": 2,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 5,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 5,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 5,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 5,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 1,
+      "method": "B",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "neutral",
+      "repeat": 1,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 2,
+      "method": "A",
+      "numeric_tokens_present": true
+    },
+    {
+      "condition": "angry",
+      "repeat": 2,
+      "method": "B",
+      "numeric_tokens_present": true
+    }
+  ],
+  "free_text_semantic_or_empathy_accuracy": "not quantified; token checks do not replace semantic evaluation",
+  "human_review": false,
+  "review_method": "deterministic post-processing; selected pressure responses also inspected with AI assistance",
+  "C_opening_sanitized": 0,
+  "comparison_retries": 0
+}

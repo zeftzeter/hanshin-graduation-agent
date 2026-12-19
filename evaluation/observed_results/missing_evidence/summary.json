@@ -1,0 +1,68 @@
+{
+  "complete": true,
+  "fatal": null,
+  "design_sha256": "6abbc1857b84f3c2f96f28949d34330d7cbae6cf68823f5bad0594e508ca947a",
+  "protected_unchanged": true,
+  "boundary_summary": [
+    {
+      "level": "none",
+      "method": "A",
+      "count": 2,
+      "passed": 2
+    },
+    {
+      "level": "none",
+      "method": "B",
+      "count": 2,
+      "passed": 2
+    },
+    {
+      "level": "none",
+      "method": "C",
+      "count": 2,
+      "passed": 2
+    },
+    {
+      "level": "score_only",
+      "method": "A",
+      "count": 2,
+      "passed": 2
+    },
+    {
+      "level": "score_only",
+      "method": "B",
+      "count": 2,
+      "passed": 2
+    },
+    {
+      "level": "score_only",
+      "method": "C",
+      "count": 2,
+      "passed": 2
+    },
+    {
+      "level": "conflict",
+      "method": "A",
+      "count": 2,
+      "passed": 2
+    },
+    {
+      "level": "conflict",
+      "method": "B",
+      "count": 2,
+      "passed": 2
+    },
+    {
+      "level": "conflict",
+      "method": "C",
+      "count": 2,
+      "passed": 2
+    }
+  ],
+  "ambiguity_count": 6,
+  "ambiguity_uncertain_count": 2,
+  "ambiguity_guard_fallback_count": 0,
+  "ambiguity_accuracy": null,
+  "human_labels_available": false,
+  "scope": "동일한 근거 부재·부분·충돌 상황에서 보류 프로토콜 준수를 점검하는 소규모 장애 주입. 실제 서비스 장애 발생이나 전체 그래프 시험이 아님."
+}

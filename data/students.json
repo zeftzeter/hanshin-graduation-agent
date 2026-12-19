@@ -1,0 +1,265 @@
+{
+  "notice": "전원 실존 학생과 관계없는 가상 실습 데이터. 인정학점 합계와 공통필수 이수 횟수만 모사하며 전체 성적표가 아니다.",
+  "students": [
+    {
+      "entry_type": "신입학",
+      "major_type": "단일",
+      "nationality_type": "내국인",
+      "college_type": "일반대학",
+      "changed_major": false,
+      "early_graduation": false,
+      "special_program": false,
+      "disabled_student": false,
+      "rule_conflict": false,
+      "graduation_term_confirmed": true,
+      "multiple_requirement_completed": null,
+      "student_id": "student_001",
+      "name": "김민준",
+      "cohort": 2022,
+      "curriculum_cohort": 2022,
+      "department": "컴퓨터공학부(컴퓨터공학전공)",
+      "registered_semesters": 8,
+      "graduation_term": "2027-02",
+      "scenario": "전공 6학점·총 6학점·비교과 80점 부족",
+      "fictional": true,
+      "credits": {
+        "basis": "official_recognized",
+        "total": 124,
+        "liberal": 38,
+        "common": 0,
+        "major": 66,
+        "other": 20,
+        "raw_adjustments_complete": true,
+        "other_excluded": 0
+      },
+      "completed_requirements": {
+        "채플": 4,
+        "성서관련": 1,
+        "기독교관련": 1,
+        "대학생활길잡이": 1,
+        "사회생활길잡이": 1,
+        "진로와상담": 4,
+        "글쓰기의기초": 1,
+        "컴퓨팅사고와SW코딩": 1,
+        "Essential English": 1,
+        "AI아트코딩과윤리": 1
+      },
+      "mileage": 220,
+      "course_samples": [
+        {
+          "name": "캡스톤디자인1",
+          "passed": true,
+          "notice": "가상 과목 예시이며 실제 학수번호·전체 성적표가 아님"
+        }
+      ]
+    },
+    {
+      "entry_type": "신입학",
+      "major_type": "단일",
+      "nationality_type": "내국인",
+      "college_type": "일반대학",
+      "changed_major": false,
+      "early_graduation": false,
+      "special_program": false,
+      "disabled_student": false,
+      "rule_conflict": false,
+      "graduation_term_confirmed": true,
+      "multiple_requirement_completed": null,
+      "student_id": "student_002",
+      "name": "이서연",
+      "cohort": 2022,
+      "curriculum_cohort": 2022,
+      "department": "컴퓨터공학부(컴퓨터공학전공)",
+      "registered_semesters": 8,
+      "graduation_term": "2027-02",
+      "scenario": "수치 기준 충족, 전공필수·논문 증빙은 추가 확인",
+      "fictional": true,
+      "credits": {
+        "basis": "official_recognized",
+        "total": 132,
+        "liberal": 40,
+        "common": 0,
+        "major": 72,
+        "other": 20,
+        "raw_adjustments_complete": true,
+        "other_excluded": 0
+      },
+      "completed_requirements": {
+        "채플": 4,
+        "성서관련": 1,
+        "기독교관련": 1,
+        "대학생활길잡이": 1,
+        "사회생활길잡이": 1,
+        "진로와상담": 4,
+        "글쓰기의기초": 1,
+        "컴퓨팅사고와SW코딩": 1,
+        "Essential English": 1,
+        "AI아트코딩과윤리": 1
+      },
+      "mileage": 320,
+      "course_samples": [
+        {
+          "name": "캡스톤디자인1",
+          "passed": true,
+          "notice": "가상 과목 예시이며 실제 학수번호·전체 성적표가 아님"
+        }
+      ]
+    },
+    {
+      "entry_type": "신입학",
+      "major_type": "단일",
+      "nationality_type": "내국인",
+      "college_type": "일반대학",
+      "changed_major": false,
+      "early_graduation": false,
+      "special_program": false,
+      "disabled_student": false,
+      "rule_conflict": false,
+      "graduation_term_confirmed": true,
+      "multiple_requirement_completed": null,
+      "student_id": "student_003",
+      "name": "박도윤",
+      "cohort": 2023,
+      "curriculum_cohort": 2023,
+      "department": "소프트웨어",
+      "registered_semesters": 8,
+      "graduation_term": "2027-02",
+      "scenario": "공통+전공 합계 60이어도 계열공통 6학점 부족",
+      "fictional": true,
+      "credits": {
+        "basis": "official_recognized",
+        "total": 130,
+        "liberal": 35,
+        "common": 30,
+        "major": 30,
+        "other": 35,
+        "raw_adjustments_complete": true,
+        "other_excluded": 0
+      },
+      "completed_requirements": {
+        "채플": 4,
+        "성서관련": 1,
+        "기독교관련": 1,
+        "대학생활길잡이": 1,
+        "사회생활길잡이": 1,
+        "진로와상담": 4,
+        "글쓰기의기초": 1,
+        "컴퓨팅사고와SW코딩": 1,
+        "Essential English": 1,
+        "AI아트코딩과윤리": 1
+      },
+      "mileage": 300,
+      "course_samples": [
+        {
+          "name": "전공 과목 예시",
+          "passed": true,
+          "notice": "전체 성적표 아님"
+        }
+      ]
+    },
+    {
+      "entry_type": "신입학",
+      "major_type": "단일",
+      "nationality_type": "내국인",
+      "college_type": "일반대학",
+      "changed_major": false,
+      "early_graduation": false,
+      "special_program": false,
+      "disabled_student": false,
+      "rule_conflict": false,
+      "graduation_term_confirmed": true,
+      "multiple_requirement_completed": false,
+      "student_id": "student_004",
+      "name": "최하린",
+      "cohort": 2025,
+      "curriculum_cohort": 2025,
+      "department": "AI·SW학",
+      "registered_semesters": 4,
+      "graduation_term": "2029-02",
+      "scenario": "재학 중 사전 점검, 다전공 의무·필수과목 미완료",
+      "fictional": true,
+      "credits": {
+        "basis": "official_recognized",
+        "total": 70,
+        "liberal": 25,
+        "common": 24,
+        "major": 12,
+        "other": 9,
+        "raw_adjustments_complete": true,
+        "other_excluded": 0
+      },
+      "completed_requirements": {
+        "채플": 4,
+        "성서관련": 1,
+        "기독교관련": 1,
+        "대학생활길잡이": 1,
+        "사회생활길잡이": 0,
+        "진로와상담": 2,
+        "글쓰기의기초": 1,
+        "컴퓨팅사고와SW코딩": 1,
+        "Essential English": 1,
+        "AI아트코딩과윤리": 0
+      },
+      "mileage": 150,
+      "course_samples": [
+        {
+          "name": "전공 과목 예시",
+          "passed": true,
+          "notice": "전체 성적표 아님"
+        }
+      ]
+    },
+    {
+      "entry_type": "신입학",
+      "major_type": "단일",
+      "nationality_type": "내국인",
+      "college_type": "일반대학",
+      "changed_major": false,
+      "early_graduation": false,
+      "special_program": false,
+      "disabled_student": false,
+      "rule_conflict": false,
+      "graduation_term_confirmed": true,
+      "multiple_requirement_completed": null,
+      "student_id": "student_005",
+      "name": "정지우",
+      "cohort": 2022,
+      "curriculum_cohort": 2022,
+      "department": "미디어영상광고홍보학부(광고홍보/미디어영상전공)",
+      "registered_semesters": 8,
+      "graduation_term": "2027-02",
+      "scenario": "원시 교양 55학점 중 6학점 초과분을 한 번 차감",
+      "fictional": true,
+      "credits": {
+        "basis": "raw_earned",
+        "total": 135,
+        "liberal": 55,
+        "common": 0,
+        "major": 60,
+        "other": 20,
+        "raw_adjustments_complete": true,
+        "other_excluded": 0
+      },
+      "completed_requirements": {
+        "채플": 4,
+        "성서관련": 1,
+        "기독교관련": 1,
+        "대학생활길잡이": 1,
+        "사회생활길잡이": 1,
+        "진로와상담": 4,
+        "글쓰기의기초": 1,
+        "컴퓨팅사고와SW코딩": 1,
+        "Essential English": 1,
+        "AI아트코딩과윤리": 1
+      },
+      "mileage": 310,
+      "course_samples": [
+        {
+          "name": "전공 과목 예시",
+          "passed": true,
+          "notice": "전체 성적표 아님"
+        }
+      ]
+    }
+  ]
+}

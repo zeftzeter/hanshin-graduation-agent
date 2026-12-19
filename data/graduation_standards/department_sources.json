@@ -1,0 +1,362 @@
+[
+  {
+    "id": "D01",
+    "title": "컴퓨터공학부 내규 이미지",
+    "url": "https://www.hs.ac.kr/sites/sce/contents/images/2023/06/20230621_140011330_55273.jpg",
+    "file": "sources/departments/sce_operating_rules.jpg",
+    "revision_or_publication": "2020-08-15",
+    "checked_on": "2026-11-27",
+    "review_status": "image_reviewed",
+    "sha256": "c1462a32b8070ed3c2f96b63baeeede5ee21f2726be7910177181c92c2c7961e"
+  },
+  {
+    "id": "D02",
+    "title": "구 컴퓨터공학부 교육과정: 제공 연도 2021",
+    "url": "https://www.hs.ac.kr/sce/11208/subview.do",
+    "file": "sources/departments/sce_curriculum.html",
+    "revision_or_publication": null,
+    "checked_on": "2026-11-27",
+    "review_status": "2021_only_not_2022_curriculum",
+    "sha256": "cdae9a35978440d26f089892203c55a6faa14457997025bc9fa9004b6f613537"
+  },
+  {
+    "id": "D03",
+    "title": "컴퓨터공학부 전공인정 및 중복 이수 금지 공지",
+    "url": "https://www.hs.ac.kr/sce/11214/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGc2NlJTJGMjIyOSUyRjMyOTE1MSUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
+    "file": "sources/departments/sce_recognition_notice.html",
+    "revision_or_publication": "2026-07-21",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "3467c7e5963979afb72c9c55584de8ad360487c89aa8891e95dfbc4d43a7fe25"
+  },
+  {
+    "id": "D04",
+    "title": "컴퓨터공학부 인정과목 및 중복 금지 표",
+    "url": "https://www.hs.ac.kr/dext5editordata/2026/07/20260721_143345720_04951.jpeg",
+    "file": "sources/departments/sce_recognition_20260721.jpeg",
+    "revision_or_publication": "2026-07-21",
+    "checked_on": "2026-11-27",
+    "review_status": "image_reviewed",
+    "sha256": "406b650d801d93e116cc93fca198ea1a1c7adab444db7e700960112cb6f0126a"
+  },
+  {
+    "id": "D05",
+    "title": "AI·SW학 운영 지침 2026.09 개정",
+    "url": "https://www.hs.ac.kr/aisw/16989/subview.do",
+    "file": "sources/departments/aisw_major_rules.html",
+    "revision_or_publication": "2026-09",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "2e60c128679fe479e2eac2cbafeef2d5223351c7f739268f858c9d073f7b4b82"
+  },
+  {
+    "id": "D06",
+    "title": "AI·SW계열 세부전공 운영 지침 2026.09 개정",
+    "url": "https://www.hs.ac.kr/aisw/16990/subview.do",
+    "file": "sources/departments/aisw_tracks_rules.html",
+    "revision_or_publication": "2026-09",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "5a617bf67d7edde2b1b8155b063d11438a6151c3991da7172805c6807151fad4"
+  },
+  {
+    "id": "D07",
+    "title": "AI·SW 운영 지침 통합 PDF: 9월 개정 전 자료",
+    "url": "https://www.hs.ac.kr/sites/kor/files/AISW계열5전공_AISW학_지침 통합본.pdf",
+    "file": "sources/departments/aisw_previous_rules.pdf",
+    "revision_or_publication": "2026-01-01",
+    "checked_on": "2026-11-27",
+    "review_status": "historical_compare_to_D05_D06",
+    "sha256": "da395feaf933555598d5a1008db316f4403f030da01e0931abbef284ef236f11"
+  },
+  {
+    "id": "D08",
+    "title": "AI·SW 복수전공 학생 졸업논문 신청 공지",
+    "url": "https://www.hs.ac.kr/bbs/aisw/3140/331127/artclView.do",
+    "file": "sources/departments/aisw_double_thesis_notice.html",
+    "revision_or_publication": "2026-08-31",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "74fd7f47b5f3ba54cc380c5dd9c0640803d57ae21811c6513d6adfe0565f4ec2"
+  },
+  {
+    "id": "D09",
+    "title": "미디어영상광고홍보학 전공부여기준",
+    "url": "https://www.hs.ac.kr/bbs/hsad/1565/64676/download.do",
+    "file": "sources/departments/hsad_major_rules_20260226.pdf",
+    "revision_or_publication": "2026-02-26",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "c7fbf5dd9f7ac0bec7ee6aca98a366cf595b2ccfa6eda47548a3d4d41e1fb3b0"
+  },
+  {
+    "id": "D10",
+    "title": "미디어영상광고홍보학 졸업논문 지침: 2026-2 공지 첨부",
+    "url": "https://www.hs.ac.kr/bbs/hsad/1565/68819/download.do",
+    "file": "sources/departments/hsad_thesis_rules_20260325_latest.pdf",
+    "revision_or_publication": "2026-03-25",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "9009f17bfa29f0c11f9f2d2141ab9aeab5bb9f37124fefa42de8223365d186e2"
+  },
+  {
+    "id": "D11",
+    "title": "미디어영상광고홍보학 2026-2 졸업논문 이수 안내",
+    "url": "https://www.hs.ac.kr/bbs/hsad/1565/333763/artclView.do",
+    "file": "sources/departments/hsad_thesis_notice_20260921.html",
+    "revision_or_publication": "2026-09-21",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "e7e5b68b7a7b3aa9d64a0422937e0c834e72fcf986b98d911cff69090a66199a"
+  },
+  {
+    "id": "D12",
+    "title": "독일어문화학 졸업지침",
+    "url": "https://www.hs.ac.kr/bbs/kor/844/68116/download.do",
+    "file": "sources/departments/german_graduation_20260701.pdf",
+    "revision_or_publication": "2026-07-01",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "a55213255f156f16517de67fc5b76c2c1aa6c3a35b9a38d25163b80bd959cf2a"
+  },
+  {
+    "id": "D13",
+    "title": "영미문화학 2026-2 졸업요건",
+    "url": "https://portal.hs.ac.kr/bbs/kor/838/68793/download.do",
+    "file": "sources/departments/english_graduation_2026_2.pdf",
+    "revision_or_publication": "2026-06-01",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "a02966c47ef7ac3d61e685f7c26dafec0263f14b0f6ab25b82bde88af244ac0b"
+  },
+  {
+    "id": "D14",
+    "title": "한국사학 졸업지침",
+    "url": "https://www.hs.ac.kr/bbs/kor/839/64113/download.do",
+    "file": "sources/departments/history_graduation_2026.pdf",
+    "revision_or_publication": "2025-05-28",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed_with_internal_conflicts",
+    "sha256": "d5f689ce0e143596696cdec98b31890c73189b231713d953cd8c867e47002608"
+  },
+  {
+    "id": "D15",
+    "title": "철학 졸업지침",
+    "url": "https://www.hs.ac.kr/bbs/kor/845/61079/download.do",
+    "file": "sources/departments/philosophy_graduation.pdf",
+    "revision_or_publication": null,
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed_nonretroactive_clause",
+    "sha256": "c2439124eb497837d727c87a9b8deffb7fa073914ef3bd3da390da5f4876192d"
+  },
+  {
+    "id": "D16",
+    "title": "디지털영상문화콘텐츠학 졸업지침",
+    "url": "https://portal.hs.ac.kr/bbs/kor/2161/64268/download.do",
+    "file": "sources/departments/digital_content_graduation.pdf",
+    "revision_or_publication": "2024-03-01",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed_with_typo",
+    "sha256": "0b93591db35407127865611515e44073a59e4865aba48c5dd4e82bb26a8eda07"
+  },
+  {
+    "id": "D17",
+    "title": "한국어문학 졸업지침",
+    "url": "https://www.hs.ac.kr/bbs/kor/3100/66648/download.do",
+    "file": "sources/departments/korean_graduation_20260309.hwp",
+    "revision_or_publication": "2025-12-01",
+    "checked_on": "2026-11-27",
+    "review_status": "hwp_text_reviewed",
+    "sha256": "0b837eb6a8a8828c343d9858a35f021a934f478ed215bf404997690fcb297629"
+  },
+  {
+    "id": "D18",
+    "title": "한국어문학 세부전공 졸업요건",
+    "url": "https://www.hs.ac.kr/bbs/kor/3100/64078/download.do",
+    "file": "sources/departments/korean_track_rules.pdf",
+    "revision_or_publication": null,
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "e3f3f08ed2a623eef5a1541a7d2d96a3c6f003c9fe4b85dc6e314cfd2f90a1b8"
+  },
+  {
+    "id": "D19",
+    "title": "경영학 내규 및 시행세칙",
+    "url": "https://www.hs.ac.kr/bbs/inno/1615/66733/download.do",
+    "file": "sources/departments/business_graduation.pdf",
+    "revision_or_publication": "2023-10-17",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "e8ea4df55e913387c4c04a893a53281014509462a1f9a6cba1cebe21f0188089"
+  },
+  {
+    "id": "D20",
+    "title": "경영학 2026-2 졸업논문 서류 안내",
+    "url": "https://www.hs.ac.kr/bbs/inno/1615/333076/artclView.do",
+    "file": "sources/departments/business_notice_20260915.html",
+    "revision_or_publication": "2026-09-15",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "9596b30bb61088be644ac39f599a5e2bce780a0758f4ad0d68a2e538755280c1"
+  },
+  {
+    "id": "D21",
+    "title": "IT경영학 2025.08.06 개정 지침 원본",
+    "url": "https://www.hs.ac.kr/bbs/itm/1895/68738/download.do",
+    "file": "sources/departments/it_business_rules_20250806.doc",
+    "revision_or_publication": "2025-08-06",
+    "checked_on": "2026-11-27",
+    "review_status": "doc_body_not_extracted_use_D22",
+    "sha256": "0a33a141f9e4db7fae392c32e0efaacf33fa8b04f69eed3cd4da28a47e269c4a"
+  },
+  {
+    "id": "D22",
+    "title": "IT경영학 세미나1·2 이수 및 면제 안내",
+    "url": "https://www.hs.ac.kr/bbs/itm/1895/332404/artclView.do",
+    "file": "sources/departments/it_business_notice_20260910.html",
+    "revision_or_publication": "2026-09-10",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "d6d56d01fa99917e91d4406db8bda105a93c97cac6d83676bbeea513e8508d2e"
+  },
+  {
+    "id": "D23",
+    "title": "IT경영학 종전 PDF 지침",
+    "url": "https://www.hs.ac.kr/bbs/kor/866/63615/download.do",
+    "file": "sources/departments/it_business_graduation.pdf",
+    "revision_or_publication": null,
+    "checked_on": "2026-11-27",
+    "review_status": "historical_use_current_notice_D22",
+    "sha256": "8546cdbdb099b8ca3385f283672a871bd779a5f31031263eb73c9f519fcd8be0"
+  },
+  {
+    "id": "D24",
+    "title": "국제경제학 졸업지침",
+    "url": "https://www.hs.ac.kr/bbs/kor/867/67868/download.do",
+    "file": "sources/departments/international_economics_20260512.pdf",
+    "revision_or_publication": "2026-05-12",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed_amendments_override_summary",
+    "sha256": "0ad084faa7a248f61eee567391a688317d76e8ee9b9b9ea89b21dedf16aed822"
+  },
+  {
+    "id": "D25",
+    "title": "경제학 졸업지침",
+    "url": "https://hs.ac.kr/bbs/kor/855/63216/download.do",
+    "file": "sources/departments/economics_graduation_202507.pdf",
+    "revision_or_publication": "2025-07-02",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "93ff133c3428eae2f8c93d68ecf93c736238df22570ca712d64b902cfe871281"
+  },
+  {
+    "id": "D26",
+    "title": "빅데이터융합학·응용통계학 논문 지침",
+    "url": "https://www.hs.ac.kr/bbs/hsstats/1196/67327/download.do",
+    "file": "sources/departments/statistics_graduation_2025.pdf",
+    "revision_or_publication": "2025-1학기",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "27e096dc82f777db4f801e74078536c5f5dd25006f47b81d101db6dd25ba488f"
+  },
+  {
+    "id": "D27",
+    "title": "빅데이터융합학 2026-2 논문·대체자격증 공지",
+    "url": "https://www.hs.ac.kr/bbs/hsstats/1196/333254/artclView.do",
+    "file": "sources/departments/statistics_notice_20260916.html",
+    "revision_or_publication": "2026-09-16",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "2a19fd9620c8543c181ce409cf1dbec07a7871c0e01fe0677d13418238079534"
+  },
+  {
+    "id": "D28",
+    "title": "휴먼서비스계열 졸업지침",
+    "url": "https://www.hs.ac.kr/bbs/kor/2429/68137/download.do",
+    "file": "sources/departments/human_services_group_20260701.pdf",
+    "revision_or_publication": "2026-07-01",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed_not_department_exam_rules",
+    "sha256": "9b9602f1520d169805d8f34046eb1f2e8ec82f5a103b3dfe4817f6cdfe2fb3f9"
+  },
+  {
+    "id": "D29",
+    "title": "특수체육학 졸업지침",
+    "url": "https://www.hs.ac.kr/bbs/kor/860/67359/download.do",
+    "file": "sources/departments/sports_graduation_20260421.pdf",
+    "revision_or_publication": "2026-04-21",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "4634fbe04147406c19deb4c714fbd07cb8d4e19066c3a4ce5bd406fd66a8ab8c"
+  },
+  {
+    "id": "D30",
+    "title": "사회학과 구 학과 내규",
+    "url": "https://www.hs.ac.kr/bbs/hssocio/2205/45217/download.do",
+    "file": "sources/departments/sociology_rules_20200817.pdf",
+    "revision_or_publication": "2020-08-17",
+    "checked_on": "2026-11-27",
+    "review_status": "historical_current_applicability_pending",
+    "sha256": "831345e28302554f64177c0f237778a7a307f0b001e72b5e91489fa4c287057d"
+  },
+  {
+    "id": "D31",
+    "title": "수리금융학 졸업요건 개정 HWP",
+    "url": "https://www.hs.ac.kr/bbs/finmath/2241/58909/download.do",
+    "file": "sources/departments/financial_math_graduation_202409.hwp",
+    "revision_or_publication": "2024-09",
+    "checked_on": "2026-11-27",
+    "review_status": "historical_compare_current_D36",
+    "sha256": "c93389d7264fec3f4e62d6182a612a5e52c233034e81dcfb0651ca02ba6a0d0d"
+  },
+  {
+    "id": "D32",
+    "title": "금융공학 2026-2 졸업시험 안내",
+    "url": "https://www.hs.ac.kr/finmath/11323/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZmlubWF0aCUyRjIyNDElMkYzMzMxMzAlMkZhcnRjbFZpZXcuZG8lM0Y%3D",
+    "file": "sources/departments/financial_math_notice_2026_2.html",
+    "revision_or_publication": "2026-09-15",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "18bd95ead9e1e05365783f09e01b6ae93474f829490262f03b852165b0622187"
+  },
+  {
+    "id": "D33",
+    "title": "사회복지학 2026-2 졸업시험 재시험 안내",
+    "url": "https://portal.hs.ac.kr/bbs/kor/858/338590/artclView.do",
+    "file": "sources/departments/social_welfare_notice_20261119.html",
+    "revision_or_publication": "2026-11-19",
+    "checked_on": "2026-11-27",
+    "review_status": "notice_only_full_rules_require_portal",
+    "sha256": "9c745fd27a0ea058e78a7e3c98f3b9eb48bf1437d7f36a7d5d6e0b232788d73f"
+  },
+  {
+    "id": "D34",
+    "title": "동아시아통상학 졸업번역 공지",
+    "url": "https://www.hs.ac.kr/eact/16899/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZWFjdCUyRjMxMzAlMkYzMTQ3NDIlMkZhcnRjbFZpZXcuZG8lM0Y%3D",
+    "file": "sources/departments/east_asia_trade_notice.html",
+    "revision_or_publication": "2026-04-06",
+    "checked_on": "2026-11-27",
+    "review_status": "notice_only_thresholds_pending",
+    "sha256": "e8a7890f300ecc54b256f659463ce8487cbc5b1a4bdc11cd383636adc470690a"
+  },
+  {
+    "id": "D35",
+    "title": "한국어문학 지침 안내 게시물",
+    "url": "https://www.hs.ac.kr/bbs/kor/3100/196895/artclView.do",
+    "file": "sources/departments/korean_rules_notice.html",
+    "revision_or_publication": "2026-03-09",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "03f6fdb559390dfd7563af82e154ddc73603f4702b36cc2978dd55df34935b25"
+  },
+  {
+    "id": "D36",
+    "title": "금융공학 졸업지침 2026.02 개정",
+    "url": "https://www.hs.ac.kr/bbs/finmath/2241/68781/download.do",
+    "file": "sources/departments/financial_engineering_graduation_202602.pdf",
+    "revision_or_publication": "2026-02",
+    "checked_on": "2026-11-27",
+    "review_status": "reviewed",
+    "sha256": "23ec8bc659d9cfa25d10ca76032adbea0ab05df7a75659ea1894365b3cc0fe65"
+  }
+]

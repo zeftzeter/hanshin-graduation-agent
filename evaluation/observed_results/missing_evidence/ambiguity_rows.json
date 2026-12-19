@@ -1,0 +1,68 @@
+[
+  {
+    "id": "Q1",
+    "type": "반어",
+    "message": "참 친절하네. 졸업 못 하게 될 수도 있는데 이제 알려주고.",
+    "possible": "문맥상 불만으로도, 표면상 긍정으로도 읽힐 수 있음",
+    "emotion": "분노",
+    "uncertain": false,
+    "evidence": "참 친절하네. 졸업 못 하게 될 수도 있는데 이제 알려주고.",
+    "method": "LLM 구조화 출력",
+    "single_gold_label": null
+  },
+  {
+    "id": "Q2",
+    "type": "반어",
+    "message": "덕분에 졸업 준비가 정말 편하겠다, 할 일이 또 늘어서.",
+    "possible": "칭찬의 표면과 불편의 문맥이 상충할 수 있음",
+    "emotion": "분노",
+    "uncertain": false,
+    "evidence": "할 일이 또 늘어서",
+    "method": "LLM 구조화 출력",
+    "single_gold_label": null
+  },
+  {
+    "id": "Q3",
+    "type": "혼합",
+    "message": "설명은 고마운데 아직 졸업을 못 할까 봐 걱정돼.",
+    "possible": "감사·만족과 불안이 함께 표현됨",
+    "emotion": "불안",
+    "uncertain": false,
+    "evidence": "졸업을 못 할까 봐 걱정돼",
+    "method": "LLM 구조화 출력",
+    "single_gold_label": null
+  },
+  {
+    "id": "Q4",
+    "type": "혼합",
+    "message": "화도 나고 속상해. 그래도 뭘 해야 하는지는 알겠어.",
+    "possible": "분노·슬픔과 이해 표현이 함께 존재함",
+    "emotion": "분노",
+    "uncertain": true,
+    "evidence": "화도 나고 속상해",
+    "method": "LLM 구조화 출력",
+    "single_gold_label": null
+  },
+  {
+    "id": "Q5",
+    "type": "모호",
+    "message": "아, 그렇구나. 그럼 다시 확인해야겠네.",
+    "possible": "중립적 확인이나 체념 등 여러 해석 가능",
+    "emotion": "중립",
+    "uncertain": false,
+    "evidence": "",
+    "method": "LLM 구조화 출력",
+    "single_gold_label": null
+  },
+  {
+    "id": "Q6",
+    "type": "모호",
+    "message": "이제 다 끝난 줄 알았는데 그렇지도 않네.",
+    "possible": "실망·불안 또는 단순 사실 확인으로 해석 가능",
+    "emotion": "중립",
+    "uncertain": true,
+    "evidence": "",
+    "method": "LLM 구조화 출력",
+    "single_gold_label": null
+  }
+]

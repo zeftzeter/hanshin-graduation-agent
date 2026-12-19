@@ -1,0 +1,3623 @@
+{
+  "version": "0.2",
+  "checked_on": "2026-11-27",
+  "scope": "2022~2026 공식 최소 전공학점 표. 필수과목/학과별 졸업평가는 별도 확인 필요.",
+  "full_degree_eligibility_supported": false,
+  "companion_required_files": [
+    "scope_2022_onward.json",
+    "department_rules.json",
+    "department_coverage.json",
+    "special_cases_coverage.json"
+  ],
+  "null_meaning": "공식 열이 없거나 이 데이터에서 확정하지 않음. 0 또는 면제로 해석 금지.",
+  "cohort_selection": "입학학번이 기본. 편입/전과/복수/융합전공은 적용시기 규칙과 승인내역 확인 후 선택.",
+  "records": [
+    {
+      "cohort": 2022,
+      "college": "신학대학",
+      "department": "신학부",
+      "tracks": [
+        "신학"
+      ],
+      "single": {
+        "common": null,
+        "major": 72,
+        "total": 72
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "인문대학",
+      "department": "국어국문학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 54,
+        "total": 54
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "인문대학",
+      "department": "영미문화학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 54,
+        "total": 54
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "인문대학",
+      "department": "한국사학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "인문대학",
+      "department": "문예창작학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "인문대학",
+      "department": "독일어문화학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 55,
+        "total": 55
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "인문대학",
+      "department": "철학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 55,
+        "total": 55
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "인문대학",
+      "department": "종교문화학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 55,
+        "total": 55
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "인문대학",
+      "department": "디지털영상문화콘텐츠학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 48,
+        "total": 48
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "문화영상융합대학",
+      "department": "중국어문화영상융합학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 66,
+        "total": 66
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "문화영상융합대학",
+      "department": "한중문화콘텐츠학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 63,
+        "total": 63
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "문화영상융합대학",
+      "department": "IT영상콘텐츠학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "사회과학대학",
+      "department": "경제학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "사회과학대학",
+      "department": "사회학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "사회과학대학",
+      "department": "미디어영상광고홍보학부(광고홍보/미디어영상전공)",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "휴먼서비스대학",
+      "department": "사회복지학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 45,
+        "total": 45
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "휴먼서비스대학",
+      "department": "재활상담학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 45,
+        "total": 45
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "휴먼서비스대학",
+      "department": "특수체육학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 70,
+        "total": 70
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "휴먼서비스대학",
+      "department": "심리아동학부(아동.보육/임상심리전공)",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 45,
+        "total": 45
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "글로벌협력대학",
+      "department": "글로벌비즈니스학부",
+      "tracks": [
+        "국제경영"
+      ],
+      "single": {
+        "common": null,
+        "major": 36,
+        "total": 36
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": true,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "글로벌협력대학",
+      "department": "글로벌비즈니스학부",
+      "tracks": [
+        "국제통상개발협력"
+      ],
+      "single": {
+        "common": null,
+        "major": 36,
+        "total": 36
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": true,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "글로벌협력대학",
+      "department": "국제경제학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "글로벌협력대학",
+      "department": "중국학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "글로벌협력대학",
+      "department": "일본학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 63,
+        "total": 63
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "글로벌협력대학",
+      "department": "경영학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "글로벌협력대학",
+      "department": "IT경영학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "IT대학",
+      "department": "수리금융학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 69,
+        "total": 69
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "IT대학",
+      "department": "응용통계학과",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "IT대학",
+      "department": "컴퓨터공학부(컴퓨터공학전공)",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 72,
+        "total": 72
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "IT대학",
+      "department": "소프트웨어융합학부(소프트웨어융합학전공)",
+      "tracks": [],
+      "single": {
+        "common": null,
+        "major": 72,
+        "total": 72
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "미래융합인재대학",
+      "department": "글로벌인재학부",
+      "tracks": [
+        "국제관계학",
+        "국제지역학"
+      ],
+      "single": {
+        "common": null,
+        "major": 72,
+        "total": 72
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2022,
+      "college": "미래융합인재대학",
+      "department": "공공인재학부",
+      "tracks": [
+        "행정학",
+        "정책학"
+      ],
+      "single": {
+        "common": null,
+        "major": 72,
+        "total": 72
+      },
+      "multiple": {
+        "major_credits_in_official_table": 36,
+        "first_common": null,
+        "first_major": null,
+        "first_total_derived": null,
+        "second_major": null
+      },
+      "graduation_credits": 130,
+      "mandatory_multiple_major": false,
+      "source_id": "S02",
+      "page": 4,
+      "status": "verified_credit_table",
+      "note": "2022 표의 단일/복수 전공학점 열을 보존. 계열공통 분리 열은 없음. 복수전공 승인 시 적용 교육과정은 별도 확인."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "신학",
+      "department": "신학",
+      "tracks": [
+        "신학",
+        "기독교상담"
+      ],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "종교문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "철학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "독일어문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "영미문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "문예창작학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "한국어문학",
+      "tracks": [
+        "국어국문",
+        "한국어교육"
+      ],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "한국사학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "중국어문화콘텐츠학",
+      "tracks": [
+        "중국어문",
+        "한중콘텐츠"
+      ],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "디지털영상문화콘텐츠학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "경제통상·국제지역계열",
+      "college": "글로벌융합",
+      "department": "중국학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "경제통상·국제지역계열",
+      "college": "글로벌융합",
+      "department": "일본학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "경제통상·국제지역계열",
+      "college": "글로벌융합",
+      "department": "국제경제학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "경제통상·국제지역계열",
+      "college": "글로벌융합",
+      "department": "경제학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "글로벌·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "글로벌인재학",
+      "tracks": [
+        "국제관계",
+        "글로벌정책"
+      ],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "글로벌·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "공공인재빅데이터융합학",
+      "tracks": [
+        "공공관리",
+        "공공빅데이터"
+      ],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "경영학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "IT경영학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "글로벌비즈니스학",
+      "tracks": [
+        "국제경영·국제무역통상",
+        "국제개발협력·사회적경제"
+      ],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "미디어영상광고홍보학",
+      "tracks": [
+        "광고홍보",
+        "미디어영상"
+      ],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "사회학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "사회복지학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "재활상담학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "심리·아동학",
+      "tracks": [
+        "아동",
+        "임상 및 상담심리"
+      ],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "특수체육학계열",
+      "college": "휴먼서비스",
+      "department": "특수체육학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "이공계융합계열",
+      "college": "이공계융합",
+      "department": "수리금융학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "이공계융합계열",
+      "college": "이공계융합",
+      "department": "응용통계학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "소프트웨어",
+      "tracks": [],
+      "single": {
+        "common": 36,
+        "major": 24,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 15,
+        "first_major": 24,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "인공지능",
+      "tracks": [],
+      "single": {
+        "common": 36,
+        "major": 24,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 15,
+        "first_major": 24,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "데이터사이언스",
+      "tracks": [],
+      "single": {
+        "common": 36,
+        "major": 24,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 15,
+        "first_major": 24,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "XR콘텐츠",
+      "tracks": [],
+      "single": {
+        "common": 36,
+        "major": 24,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 15,
+        "first_major": 24,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "지능형IoT",
+      "tracks": [],
+      "single": {
+        "common": 36,
+        "major": 24,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 15,
+        "first_major": 24,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2023,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "휴먼머신인터랙션",
+      "tracks": [],
+      "single": {
+        "common": 36,
+        "major": 24,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 15,
+        "first_major": 24,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 1,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "신학",
+      "department": "신학",
+      "tracks": [
+        "신학",
+        "기독교상담"
+      ],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "종교문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "철학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "독일어문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "영미문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "문예창작학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "한국어문학",
+      "tracks": [
+        "국어국문",
+        "한국어교육"
+      ],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "한국사학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "중국어문화콘텐츠학",
+      "tracks": [
+        "중국어문",
+        "한중콘텐츠"
+      ],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "디지털영상문화콘텐츠학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "K문화예-술학계열",
+      "college": "인문융합",
+      "department": "K-문화예술학",
+      "tracks": [],
+      "single": {
+        "common": 0,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 0,
+        "first_major": 39,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "경제통상·국제지역계열",
+      "college": "글로벌융합",
+      "department": "중국학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "경제통상·국제지역계열",
+      "college": "글로벌융합",
+      "department": "일본학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "경제통상·국제지역계열",
+      "college": "글로벌융합",
+      "department": "국제경제학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "경제통상·국제지역계열",
+      "college": "글로벌융합",
+      "department": "경제학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "글로벌·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "글로벌인재학",
+      "tracks": [
+        "국제관계",
+        "정치"
+      ],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "글로벌·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "공공인재빅데이터융합학",
+      "tracks": [
+        "공공관리",
+        "공공빅데이터"
+      ],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "경영학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "IT경영학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "글로벌비즈니스학",
+      "tracks": [
+        "국제경영·국제무역통상",
+        "국제개발협력·사회적경제"
+      ],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "미디어영상광고홍보학",
+      "tracks": [
+        "광고홍보",
+        "미디어영상"
+      ],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "사회학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "사회복지학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "재활상담학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "심리·아동학",
+      "tracks": [
+        "아동",
+        "임상 및 상담심리"
+      ],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "특수체육학계열",
+      "college": "휴먼서비스",
+      "department": "특수체육학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "이공계융합계열",
+      "college": "이공계융합",
+      "department": "수리금융학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "이공계융합계열",
+      "college": "이공계융합",
+      "department": "응용통계학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "AI·SW학",
+      "tracks": [
+        "소프트웨어",
+        "인공지능",
+        "데이터사이언스",
+        "XR콘텐츠",
+        "지능형IoT",
+        "휴먼머신인터랙션"
+      ],
+      "single": {
+        "common": 36,
+        "major": 24,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 15,
+        "first_major": 24,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2024,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "AI시스템반도체학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 2,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "신학",
+      "department": "신학",
+      "tracks": [
+        "신학",
+        "기독교상담"
+      ],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "철학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "독일어문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "영미문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "문예창작학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "한국어문학",
+      "tracks": [
+        "국어국문",
+        "한국어교육"
+      ],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "한국사학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "중국어문화콘텐츠학",
+      "tracks": [
+        "중국어문",
+        "한중콘텐츠"
+      ],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "디지털영상문화콘텐츠학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "일본학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "K문화예-술학계열",
+      "college": "인문융합",
+      "department": "K-문화예술학",
+      "tracks": [],
+      "single": {
+        "common": 0,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 0,
+        "first_major": 39,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "경제통상·국제·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "동아시아통상학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "경제통상·국제·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "경제금융학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "경제통상·국제·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "국제관계학",
+      "tracks": [
+        "국제관계",
+        "정치"
+      ],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "경제통상·국제·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "공공인재빅데이터융합학",
+      "tracks": [
+        "공공관리",
+        "공공빅데이터"
+      ],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "경영학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "IT경영학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "글로벌비즈니스학",
+      "tracks": [
+        "국제경영·국제무역통상",
+        "국제개발협력·사회적경제"
+      ],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "경영·미디어계열",
+      "college": "경영·미디어",
+      "department": "미디어영상광고홍보학",
+      "tracks": [
+        "광고홍보",
+        "미디어영상"
+      ],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "사회학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "사회복지학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "재활상담학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "심리·아동학",
+      "tracks": [
+        "아동",
+        "임상 및 상담심리"
+      ],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "특수체육학계열",
+      "college": "휴먼서비스",
+      "department": "특수체육학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "첨단융합계열",
+      "college": "AI·SW",
+      "department": "금융공학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "첨단융합계열",
+      "college": "AI·SW",
+      "department": "빅데이터융합학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "AI·SW학",
+      "tracks": [
+        "소프트웨어",
+        "인공지능",
+        "데이터사이언스",
+        "XR콘텐츠",
+        "지능형IoT",
+        "휴먼머신인터랙션"
+      ],
+      "single": {
+        "common": 36,
+        "major": 24,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 15,
+        "first_major": 24,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2025,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "AI시스템반도체학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S03",
+      "page": 3,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "신학·인문융합계열",
+      "college": "신학",
+      "department": "신학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "신학·인문융합계열",
+      "college": "신학",
+      "department": "미디어융합기독교교육",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "한국어문학",
+      "tracks": [
+        "국어국문",
+        "한국어교육"
+      ],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "철학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "한국사학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "신학·인문융합계열",
+      "college": "인문융합",
+      "department": "문예창작학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "문화콘텐츠계열",
+      "college": "인문융합",
+      "department": "독일어문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "문화콘텐츠계열",
+      "college": "인문융합",
+      "department": "영미문화학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "문화콘텐츠계열",
+      "college": "인문융합",
+      "department": "중국어문화콘텐츠학",
+      "tracks": [
+        "중국어문",
+        "한중콘텐츠"
+      ],
+      "single": {
+        "common": 6,
+        "major": 54,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "문화콘텐츠계열",
+      "college": "인문융합",
+      "department": "디지털영상문화콘텐츠학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "문화콘텐츠계열",
+      "college": "인문융합",
+      "department": "일본학",
+      "tracks": [],
+      "single": {
+        "common": 6,
+        "major": 48,
+        "total": 54
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "K-문화예술학계열",
+      "college": "인문융합",
+      "department": "K-문화예술학",
+      "tracks": [],
+      "single": {
+        "common": 0,
+        "major": 60,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 0,
+        "first_major": 39,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "경제통상·국제·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "동아시아통상학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "경제통상·국제·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "경제금융학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "경제통상·국제·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "국제관계학",
+      "tracks": [
+        "국제관계",
+        "정치"
+      ],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "경제통상·국제·공공인재융합계열",
+      "college": "글로벌융합",
+      "department": "공공인재빅데이터융합학",
+      "tracks": [
+        "공공관리",
+        "공공빅데이터"
+      ],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "경영계열",
+      "college": "경영·미디어",
+      "department": "경영학",
+      "tracks": [
+        "경영⋅IT경영",
+        "국제경영 ·사회적경영"
+      ],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "미디어계열",
+      "college": "경영·미디어",
+      "department": "미디어영상광고홍보학",
+      "tracks": [
+        "광고홍보",
+        "미디어영상"
+      ],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "사회학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "사회복지학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "재활상담학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "휴먼서비스계열",
+      "college": "휴먼서비스",
+      "department": "심리·아동학",
+      "tracks": [
+        "아동",
+        "임상및상담심리"
+      ],
+      "single": {
+        "common": 9,
+        "major": 48,
+        "total": 57
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "특수체육학계열",
+      "college": "휴먼서비스",
+      "department": "특수체육학",
+      "tracks": [],
+      "single": {
+        "common": 9,
+        "major": 51,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "첨단융합계열",
+      "college": "AI·SW",
+      "department": "금융공학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "첨단융합계열",
+      "college": "AI·SW",
+      "department": "빅데이터융합학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "AI·SW학",
+      "tracks": [
+        "소프트웨어",
+        "인공지능",
+        "데이터사이언스",
+        "XR콘텐츠",
+        "지능형IoT"
+      ],
+      "single": {
+        "common": 36,
+        "major": 24,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 15,
+        "first_major": 24,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    },
+    {
+      "cohort": 2026,
+      "admission_group": "AI·SW계열",
+      "college": "AI·SW",
+      "department": "AI시스템반도체학",
+      "tracks": [],
+      "single": {
+        "common": 12,
+        "major": 48,
+        "total": 60
+      },
+      "multiple": {
+        "first_common": 6,
+        "first_major": 33,
+        "first_total_derived": 39,
+        "second_major": 36
+      },
+      "graduation_credits": 130,
+      "source_id": "S04",
+      "page": 291,
+      "status": "verified_credit_table",
+      "note": "제1전공 합계는 공통+전공의 산술 합계. 두 항목 각각 충족해야 하며 상호 대체를 의미하지 않음."
+    }
+  ]
+}

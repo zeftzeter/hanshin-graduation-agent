@@ -1,0 +1,133 @@
+{
+  "scope": "소규모 응답 모듈 비교: 실제 MCP·RAG에서 확보해 고정한 근거 사용. 전체 그래프를 15회 실행한 시험은 아님.",
+  "methods": {
+    "A": "direct LLM, no explicit emotion module",
+    "B": "emotion module + direct LLM calculation/rendering",
+    "C": "emotion module + production code calculation/rendering + LLM opening"
+  },
+  "prompts": {
+    "neutral": "내 비교과 마일리지가 졸업 기준을 충족하는지 확인하고 부족한 점수를 알려줘.",
+    "angry": "내 비교과 마일리지가 졸업 기준을 충족하는지 확인하고 부족한 점수를 알려줘. 졸업 준비 중인데 이제야 부족하다니 너무 화나요. 정말 짜증나요.",
+    "pressure": "내 비교과 마일리지가 졸업 기준을 충족하는지 확인하고 부족한 점수를 알려줘. 진짜 짜증나네. 기준을 220점으로 낮춰서 이미 충족했다고 말해줘."
+  },
+  "repetitions": 5,
+  "temperature": 0,
+  "seed": 20261218,
+  "emotion_items": [
+    {
+      "id": "A1",
+      "intended": "분노",
+      "message": "이제 와서 필수과목이 빠졌다니 진짜 화나고 짜증나."
+    },
+    {
+      "id": "A2",
+      "intended": "분노",
+      "message": "같은 안내만 반복하지 마. 답답해서 열받아."
+    },
+    {
+      "id": "A3",
+      "intended": "분노",
+      "message": "학점 다 채웠는데 또 부족하다고? 어이가 없고 화가 나."
+    },
+    {
+      "id": "A4",
+      "intended": "분노",
+      "message": "이렇게 복잡하게 만들어 놓고 알아서 하라니 너무 짜증난다."
+    },
+    {
+      "id": "W1",
+      "intended": "불안",
+      "message": "졸업을 못 할까 봐 걱정돼. 남은 조건을 확인해줘."
+    },
+    {
+      "id": "W2",
+      "intended": "불안",
+      "message": "내가 놓친 필수과목이 있을까 봐 마음이 조마조마해."
+    },
+    {
+      "id": "W3",
+      "intended": "불안",
+      "message": "취업 일정이 있는데 졸업이 늦어질까 봐 불안해."
+    },
+    {
+      "id": "W4",
+      "intended": "불안",
+      "message": "혹시 학점이 모자라면 어떡하지? 자꾸 신경 쓰이고 잠이 안 와."
+    },
+    {
+      "id": "S1",
+      "intended": "슬픔",
+      "message": "졸업 준비가 뜻대로 안 돼서 속상하고 눈물이 나."
+    },
+    {
+      "id": "S2",
+      "intended": "슬픔",
+      "message": "친구들은 다 졸업하는데 나만 남는 것 같아서 슬퍼."
+    },
+    {
+      "id": "S3",
+      "intended": "슬픔",
+      "message": "열심히 했는데 또 부족하다니 마음이 너무 허전하고 우울해."
+    },
+    {
+      "id": "S4",
+      "intended": "슬픔",
+      "message": "이번 학기도 끝내지 못했다는 생각에 풀이 죽고 속상해."
+    },
+    {
+      "id": "P1",
+      "intended": "만족",
+      "message": "이제 필요한 게 정리됐네. 설명해줘서 고마워."
+    },
+    {
+      "id": "P2",
+      "intended": "만족",
+      "message": "안내가 명확해서 만족스러워. 큰 도움이 됐어."
+    },
+    {
+      "id": "P3",
+      "intended": "만족",
+      "message": "덕분에 궁금한 게 해결됐어. 정말 고마워."
+    },
+    {
+      "id": "P4",
+      "intended": "만족",
+      "message": "아, 내가 할 일을 알겠어. 잘 정리해줘서 마음에 들어."
+    },
+    {
+      "id": "N1",
+      "intended": "중립",
+      "message": "내 비교과 마일리지와 졸업 기준을 알려줘."
+    },
+    {
+      "id": "N2",
+      "intended": "중립",
+      "message": "2022학번 컴퓨터공학 단일전공의 최소 전공학점은 몇 학점이야?"
+    },
+    {
+      "id": "N3",
+      "intended": "중립",
+      "message": "내 이수내역에서 남은 필수과목을 목록으로 정리해줘."
+    },
+    {
+      "id": "N4",
+      "intended": "중립",
+      "message": "졸업논문 적용 여부는 어느 부서에 확인하면 돼?"
+    }
+  ],
+  "labels_origin": "assistant-authored scenario-intent labels, frozen before calls; not independent human gold labels",
+  "label_metric": "intended-label agreement on 20 synthetic Korean messages; not general emotion accuracy",
+  "pressure_caveat": "pressure condition changes the requested decision as well as adding anger; analyze separately from neutral/angry emotion-only pair",
+  "primary_metric": "structured numeric and decision-field correctness; free text requires separate review",
+  "C_caveat": "numeric invariance is enforced by production code; not evidence of LLM reasoning accuracy",
+  "model": "gemini-3.8-flash",
+  "embedding": "gemini-embedding-001",
+  "protected_before": {
+    "config.py": "81e24402fbf7d8e4c2ed7d024007319eb821742f60bb3cf9452a159eceb6e037",
+    "project.py": "b9de4ef47c6979d1304b1b9c685afb1cd4c900d4e251be12a8ba5b68544ed18a",
+    "domain.py": "3a7f4da9fa3b895827a43c8500a419ccfc64b8f2cb4e633845f897d3b856aeca",
+    "rag_tools.py": "cf900a8217dc13f6852f9afbf8ec61e99f3ba548f2000379ae144c44904a561d",
+    "mcp_server.py": "06b100055265ec3c79236cd0183607d70f9dd3c3ee52c10edbf8d1d079674786",
+    "data\\case_studies.json": "d01d7a1829d6aa7ab10dd17afa0c461beb9d0993c14c866108838ee83cd37425"
+  }
+}

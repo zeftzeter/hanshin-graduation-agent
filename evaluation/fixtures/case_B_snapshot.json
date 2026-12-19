@@ -1,0 +1,64 @@
+{
+  "students": [
+    {
+      "student_id": "case_B",
+      "name": "가상 사례 B",
+      "case_study": true,
+      "audit_stage": "planning",
+      "fictional": true,
+      "entry_type": "신입학",
+      "major_type": "단일",
+      "nationality_type": "내국인",
+      "college_type": "일반대학",
+      "changed_major": false,
+      "early_graduation": false,
+      "special_program": false,
+      "disabled_student": false,
+      "rule_conflict": false,
+      "graduation_term_confirmed": false,
+      "multiple_requirement_completed": null,
+      "cohort": 2022,
+      "curriculum_cohort": 2022,
+      "department": "컴퓨터공학부(컴퓨터공학전공)",
+      "registered_semesters": 8,
+      "registration_verified": true,
+      "graduation_term": "2027-02",
+      "current_term": {
+        "year": 2026,
+        "semester": 2
+      },
+      "planning_credits_per_semester": 18,
+      "completed_requirements": {
+        "채플": 2,
+        "성서관련": 0,
+        "기독교관련": 1,
+        "대학생활길잡이": 0,
+        "사회생활길잡이": 1,
+        "진로와상담": 2
+      },
+      "course_samples": [],
+      "classification_note": "가상 데이터에 설정한 이수구분",
+      "credits": {
+        "basis": "official_recognized",
+        "total": 118,
+        "liberal": 34,
+        "common": 0,
+        "major": 72,
+        "other": 12,
+        "raw_adjustments_complete": true,
+        "other_excluded": 0
+      },
+      "in_progress": {
+        "total": 12,
+        "liberal": 6,
+        "common": 0,
+        "major": 6,
+        "other": 0
+      },
+      "scenario": "총학점은 수강 중 학점까지 채울 수 있으나 저학년 필수와 비교과가 누락된 가상학생",
+      "mileage": 220,
+      "gpa": 3.1,
+      "source_kind": "synthetic"
+    }
+  ]
+}

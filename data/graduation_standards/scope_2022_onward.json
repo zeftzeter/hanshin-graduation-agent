@@ -1,0 +1,32 @@
+{
+  "institution": "한신대학교",
+  "degree_level": "학부",
+  "minimum_admission_cohort": 2022,
+  "maximum_verified_credit_table_cohort": 2026,
+  "future_cohort_policy": "공식 해당 학번 자료 확보 전 추가확인",
+  "checked_on": "2026-11-27",
+  "overall_status": "reference_under_verification_not_final_degree_audit",
+  "decision_inputs": [
+    "입학학번",
+    "실제 소속 및 교육과정 코드",
+    "전과·편입·복수전공 승인정보",
+    "전공유형·트랙",
+    "졸업예정 학년도·학기",
+    "과목별 이수·재수강·대체인정",
+    "비교과·자격·활동 증빙",
+    "증빙 취득일·유효기간"
+  ],
+  "source_selection": [
+    "공통 학칙 및 학번별 별표",
+    "전공별 교육과정",
+    "학과 지침의 적용·시행·경과조항",
+    "해당 졸업학기 공지"
+  ],
+  "not_automatic": [
+    "최근 자료가 무조건 과거학번에 적용됨",
+    "학과명 유사성에 의한 규정 자동 승계",
+    "확인되지 않은 과목대체나 면제",
+    "일반 졸업 GPA1.75 강제"
+  ],
+  "unknown_or_conflicting_rule_policy": "추가확인 표시; 졸업가능 확정 금지"
+}

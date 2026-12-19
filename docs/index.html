@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="규정 검색과 이수내역 조회, 감정에 맞는 안내를 연결한 한신 졸업길잡이 프로젝트.">
+  <meta name="theme-color" content="#183d38">
+  <title>한신 졸업길잡이 · 프로젝트 소개</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#" aria-label="한신 졸업길잡이 처음으로"><span class="brand-mark" aria-hidden="true">길</span>한신 졸업길잡이</a>
+    <nav aria-label="주요 메뉴"><a href="#how">처리 흐름</a><a href="#cases">사례</a><a href="#run">실행하기</a><a class="repo-link" href="https://github.com/zeftzeter/hanshin-graduation-agent">GitHub ↗</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> 인지감성 AI · 기말 프로젝트</p>
+        <h1 id="hero-title">졸업 준비,<br>근거부터 <em>차근차근.</em></h1>
+        <p class="lead">“학점은 채웠는데, 뭐가 더 남았지?”<br>학생의 상황과 감정 표현을 살피고,<br class="desktop"> 규정과 이수내역을 함께 확인하는 AI 안내 도우미입니다.</p>
+        <div class="actions"><a class="button primary" href="#run">로컬에서 실행하기 <span>↗</span></a><a class="text-link" href="https://github.com/zeftzeter/hanshin-graduation-agent">소스코드 보기 →</a></div>
+        <p class="hero-note">LangGraph · RAG · MCP <span> / </span> Python 3.12 · 터미널 실행</p>
+      </div>
+      <aside class="preview" aria-label="가상 B의 시연 설정 요약">
+        <div class="preview-head"><span class="window-dots" aria-hidden="true">● ● ●</span><span>가상 사례 B · 시연 설정</span></div>
+        <div class="question">내 비교과 마일리지,<br>얼마나 더 필요해?</div>
+        <div class="evidence-line"><span class="check-icon" aria-hidden="true">✓</span> 문서 근거와 MCP 조회값 확인</div>
+        <div class="mileage"><strong>220<span> / 300점</span></strong><span class="status">80점 부족</span></div>
+        <div class="progress" role="img" aria-label="기준 300점 중 220점"><span></span></div>
+        <p class="preview-reply">감정에 맞게 설명하되,<br><strong>확인한 수치와 적용 기준을 표시합니다.</strong></p>
+        <div class="preview-footer"><span>근거 확인</span><span>안내문 작성</span><span>초안 검토</span></div>
+        <p class="preview-label">소개용 요약입니다. 실제 에이전트 출력은 로컬 터미널에서 확인합니다.</p>
+      </aside>
+    </section>
+    <div class="notice-band"><p class="wrap"><strong>먼저 알아두세요.</strong> 학교의 공식 서비스나 최종 졸업 판정이 아닙니다. 공개본은 가상학생을 사용하며, 상담 기능은 문의처와 메모를 준비합니다.</p></div>
+
+    <section id="how" class="section wrap">
+      <div class="section-heading"><p class="eyebrow">HOW IT WORKS</p><h2>질문에서 검토까지,<br>확인한 내용을 이어갑니다.</h2><p>수업의 ch9_starter 구조를 졸업요건 안내 주제로 확장했습니다.</p></div>
+      <ol class="flow">
+        <li><span class="step">01</span><h3>질문·감정 분석</h3><p>무엇을 묻는지, 어떤 감정 표현이 있는지 살핍니다.</p></li>
+        <li class="research-step"><span class="step">02</span><h3>조사 감독</h3><p>필요한 담당과 도구를 호출합니다.</p><div class="workers"><span>문서 담당 <b>RAG</b></span><span>시스템 담당 <b>MCP</b></span></div></li>
+        <li><span class="step">03</span><h3>근거 검수</h3><p>학생·규정·조회값을 대조합니다. 누락과 충돌은 보류합니다.</p></li>
+        <li><span class="step">04</span><h3>안내문 작성</h3><p>LLM의 시작 문장에 코드가 계산한 사실을 연결합니다.</p></li>
+        <li><span class="step">05</span><h3>상담 준비</h3><p>직접 요청한 경우 문의처와 전달할 메모를 정리합니다.</p></li>
+        <li><span class="step">06</span><h3>초안 검토</h3><p>이용자의 승인·거절을 기다린 뒤 흐름을 이어갑니다.</p></li>
+      </ol>
+      <p class="flow-note">일반 안내는 작성 단계로, 명시적 상담 요청은 상담 준비로 분기합니다. 문서·시스템 담당은 조사 감독 내부에서 호출되는 역할이며, 별도의 병렬 노드로 표시하지 않았습니다.</p>
+    </section>
+
+    <section id="cases" class="cases-section"><div class="section wrap">
+      <div class="section-heading row-heading"><div><p class="eyebrow">PUBLIC DEMO CASES</p><h2>다른 상황, 다른 확인 순서.</h2></div><p>공개본에서는 세 가상학생으로 재현합니다.<br>실제 성적 기반 사례 A는 공개하지 않습니다.</p></div>
+      <div class="case-grid">
+        <article class="case-card"><div class="case-top"><span class="case-id">B</span><span class="tag">필수요건 누락</span></div><h3>총학점을 채우면<br>다 끝난 걸까?</h3><p class="case-meta">2022학번 · 컴퓨터공학 · 가상학생</p><p>취득 118학점에 수강 중 12학점. 총학점 전망과 별개로 필수과목과 비교과 80점이 남았습니다.</p><div class="case-focus"><span>살펴볼 동작</span>지속 항의 → 명시적 상담 요청</div></article>
+        <article class="case-card"><div class="case-top"><span class="case-id">C</span><span class="tag">조기졸업 준비</span></div><h3>조건이 좋아도<br>허가는 따로.</h3><p class="case-meta">6학기 · 134학점 · 평점 4.35</p><p>조기졸업 수치 조건을 살펴보고, 신청·학과 요건과 학교의 최종 허가를 구분해 안내합니다.</p><div class="case-focus"><span>살펴볼 동작</span>수치 충족과 추가 확인 구분</div></article>
+        <article class="case-card"><div class="case-top"><span class="case-id">D</span><span class="tag">다른 학과 기준</span></div><h3>다른 전공에는<br>그 전공의 기준을.</h3><p class="case-meta">2022학번 · 미디어영상광고홍보</p><p>총 130·전공 60학점. 컴공 72학점 기준을 복사하지 않고, 남은 공통필수와 학과 요건을 확인합니다.</p><div class="case-focus"><span>살펴볼 동작</span>항의 → 이해 → 감사의 대화</div></article>
+      </div>
+    </div></section>
+
+    <section id="run" class="section wrap run-section">
+      <div class="section-heading"><p class="eyebrow">GET STARTED</p><h2>소개는 여기까지.<br>동작은 터미널에서 확인하세요.</h2><p>코드를 내려받아 가상환경을 만들면 API 없이 로컬 흐름부터 확인할 수 있습니다.</p></div>
+      <div class="run-grid">
+        <div class="install-card"><span class="small-label">01 · 최초 설치 · PowerShell</span><pre><code>git clone https://github.com/zeftzeter/hanshin-graduation-agent.git
+cd hanshin-graduation-agent
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt</code></pre><a href="https://github.com/zeftzeter/hanshin-graduation-agent#설치">환경·인증 설정 자세히 →</a></div>
+        <div class="command-card"><span class="small-label">02 · 실행 모드 선택</span><div class="mode-buttons" role="group" aria-label="실행 모드"><button type="button" class="selected" data-mode="offline" aria-pressed="true">API 없이 연습</button><button type="button" data-mode="final" aria-pressed="false">감정·정보 비교</button><button type="button" data-mode="conversation" aria-pressed="false">연속 대화</button></div><p id="mode-description">규칙 기반 안내로 로컬 MCP·검색·그래프를 연결합니다. 실제 AI 감정 판단 시연과 구분합니다.</p><div class="command-line"><code id="run-command">.\run.ps1 -Mode cases -Case B -Offline -Evidence</code><button type="button" id="copy-command" aria-label="실행 명령어 복사">복사</button></div><p class="key-note">실제 AI 모드는 본인의 API 키가 필요합니다. 키는 로컬 .env에만 저장합니다.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap section notes-section" aria-labelledby="notes-title"><div><p class="eyebrow">SCOPE & EVIDENCE</p><h2 id="notes-title">가능한 일과,<br>아직 확인할 일.</h2></div><div class="notes-copy"><p>공개 규정 카드와 로컬 가상 학적을 사용하는 실습입니다. 학교 시스템 연결, 학생 인증, 졸업 허가나 상담 접수 기능은 포함하지 않습니다.</p><p>판정 필드가 맞아도 자유 문장의 표현은 별도 점검이 필요합니다. 보조 점검의 통과 수를 일반 정확도나 사용자 감정 개선 효과로 해석하지 않습니다.</p><p>규정은 확인일이 있는 자료입니다. 개인별 대체인정, 학과 졸업평가, 다음 학기 개설 여부는 공식 안내와 담당자를 통해 다시 확인해야 합니다.</p><div class="document-links"><a href="https://github.com/zeftzeter/hanshin-graduation-agent/blob/main/docs/VALIDATION.md">검증과 한계 ↗</a><a href="https://github.com/zeftzeter/hanshin-graduation-agent/blob/main/docs/REFERENCES.md">관련 연구·자료 ↗</a><a href="https://github.com/zeftzeter/hanshin-graduation-agent/blob/main/docs/DEMO.md">시연 안내 ↗</a></div></div></section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#"><span class="brand-mark" aria-hidden="true">길</span>한신 졸업길잡이</a><p>인지감성 AI 기말 프로젝트 · 학교 비공식 실습 프로젝트</p><a href="https://github.com/zeftzeter/hanshin-graduation-agent">GitHub에서 코드 보기 ↗</a></footer>
+  <span id="copy-status" class="sr-only" role="status" aria-live="polite"></span>
+</body>
+</html>

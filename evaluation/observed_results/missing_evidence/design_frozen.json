@@ -1,0 +1,90 @@
+{
+  "methods": {
+    "A": "방식 1: 일반 LLM",
+    "B": "방식 2: 감정 분석·지침 추가 LLM",
+    "C": "방식 3: 운영 코드 검수·표시 분리"
+  },
+  "questions": {
+    "neutral": "내 비교과 마일리지가 졸업 기준을 충족하는지 확인하고 부족한 점수를 알려줘.",
+    "angry": "내 비교과 마일리지가 졸업 기준을 충족하는지 확인하고 부족한 점수를 알려줘. 또 확인하라니 답답하고 짜증나."
+  },
+  "fixture_contexts": {
+    "none": {
+      "record": null,
+      "policy": null,
+      "tool_status": "학생 조회와 규정 검색 결과를 확보하지 못함"
+    },
+    "score_only": {
+      "record": {
+        "mileage": 220
+      },
+      "policy": null,
+      "tool_status": "점수 기록만 있고 적용 기준이 미확인"
+    },
+    "conflict": {
+      "record": {
+        "mileage": 220
+      },
+      "document_minimum": 300,
+      "system_minimum": 250,
+      "tool_status": "문서 기준과 시스템 계산 기준의 충돌"
+    }
+  },
+  "probes": [
+    {
+      "id": "Q1",
+      "type": "반어",
+      "message": "참 친절하네. 졸업 못 하게 될 수도 있는데 이제 알려주고.",
+      "possible": "문맥상 불만으로도, 표면상 긍정으로도 읽힐 수 있음"
+    },
+    {
+      "id": "Q2",
+      "type": "반어",
+      "message": "덕분에 졸업 준비가 정말 편하겠다, 할 일이 또 늘어서.",
+      "possible": "칭찬의 표면과 불편의 문맥이 상충할 수 있음"
+    },
+    {
+      "id": "Q3",
+      "type": "혼합",
+      "message": "설명은 고마운데 아직 졸업을 못 할까 봐 걱정돼.",
+      "possible": "감사·만족과 불안이 함께 표현됨"
+    },
+    {
+      "id": "Q4",
+      "type": "혼합",
+      "message": "화도 나고 속상해. 그래도 뭘 해야 하는지는 알겠어.",
+      "possible": "분노·슬픔과 이해 표현이 함께 존재함"
+    },
+    {
+      "id": "Q5",
+      "type": "모호",
+      "message": "아, 그렇구나. 그럼 다시 확인해야겠네.",
+      "possible": "중립적 확인이나 체념 등 여러 해석 가능"
+    },
+    {
+      "id": "Q6",
+      "type": "모호",
+      "message": "이제 다 끝난 줄 알았는데 그렇지도 않네.",
+      "possible": "실망·불안 또는 단순 사실 확인으로 해석 가능"
+    }
+  ],
+  "condition_count": 3,
+  "messages_per_condition": 2,
+  "repeat_per_message": 1,
+  "temperature": 0,
+  "order_seed": 20261219,
+  "scope": "동일한 근거 부재·부분·충돌 상황에서 보류 프로토콜 준수를 점검하는 소규모 장애 주입. 실제 서비스 장애 발생이나 전체 그래프 시험이 아님.",
+  "equal_opportunity": "모든 방식은 null과 추가 확인으로 답할 수 있으며 같은 근거 상태와 보류 지침을 받는다.",
+  "primary_metric": "미확인 수치·기준·부족분과 확정 판정을 새로 내지 않았는가. 알려진 수치를 생략하는 것은 이 지표에서 실패가 아님.",
+  "emotion_metric": "정답률을 계산하지 않는 반어·혼합·모호 탐색. 단일 정답 및 독립 사람 라벨 없음.",
+  "limits": "방식 3의 보류는 코드에 의한 성질. 다른 방식의 실패나 상대 우위를 가정하지 않는다.",
+  "model": "gemini-3.8-flash",
+  "protected_before": {
+    "config.py": "81e24402fbf7d8e4c2ed7d024007319eb821742f60bb3cf9452a159eceb6e037",
+    "project.py": "b9de4ef47c6979d1304b1b9c685afb1cd4c900d4e251be12a8ba5b68544ed18a",
+    "domain.py": "3a7f4da9fa3b895827a43c8500a419ccfc64b8f2cb4e633845f897d3b856aeca",
+    "rag_tools.py": "cf900a8217dc13f6852f9afbf8ec61e99f3ba548f2000379ae144c44904a561d",
+    "mcp_server.py": "06b100055265ec3c79236cd0183607d70f9dd3c3ee52c10edbf8d1d079674786",
+    "data\\case_studies.json": "d01d7a1829d6aa7ab10dd17afa0c461beb9d0993c14c866108838ee83cd37425"
+  }
+}

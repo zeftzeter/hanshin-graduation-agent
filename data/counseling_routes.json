@@ -1,0 +1,21 @@
+{
+  "notice": "공식 공지에서 확인한 문의처. 로컬 상담 메모 준비용이며 실시간 연결·학교 접수 기능은 없음. 운영시간·담당자는 연락 전 원문 확인.",
+  "routes": [
+    {
+      "department": "컴퓨터공학부(컴퓨터공학전공)",
+      "name": "AI·SW 대학 대학행정팀 · 컴퓨터공학부 문의",
+      "phone": "031-379-0630",
+      "source_url": "https://www.hs.ac.kr/bbs/sce/2229/329151/artclView.do",
+      "source_title": "컴퓨터공학부 전공인정 과목 및 중복 이수 금지 안내",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "department": "미디어영상광고홍보학부(광고홍보/미디어영상전공)",
+      "name": "미디어영상광고홍보학 행정실",
+      "phone": "031-379-0440",
+      "source_url": "https://www.hs.ac.kr/bbs/hsad/1565/333763/artclView.do",
+      "source_title": "2026-2학기 졸업논문 지도교수 배정 및 이수 지침 안내",
+      "checked_on": "2026-12-18"
+    }
+  ]
+}

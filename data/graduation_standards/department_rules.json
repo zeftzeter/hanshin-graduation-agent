@@ -1,0 +1,523 @@
+{
+  "scope": {
+    "institution": "한신대학교",
+    "degree_level": "학부",
+    "minimum_admission_cohort": 2022,
+    "maximum_verified_credit_table_cohort": 2026,
+    "future_cohort_policy": "공식 해당 학번 자료 확보 전 추가확인",
+    "checked_on": "2026-11-27",
+    "overall_status": "reference_under_verification_not_final_degree_audit",
+    "decision_inputs": [
+      "입학학번",
+      "실제 소속 및 교육과정 코드",
+      "전과·편입·복수전공 승인정보",
+      "전공유형·트랙",
+      "졸업예정 학년도·학기",
+      "과목별 이수·재수강·대체인정",
+      "비교과·자격·활동 증빙",
+      "증빙 취득일·유효기간"
+    ],
+    "source_selection": [
+      "공통 학칙 및 학번별 별표",
+      "전공별 교육과정",
+      "학과 지침의 적용·시행·경과조항",
+      "해당 졸업학기 공지"
+    ],
+    "not_automatic": [
+      "최근 자료가 무조건 과거학번에 적용됨",
+      "학과명 유사성에 의한 규정 자동 승계",
+      "확인되지 않은 과목대체나 면제",
+      "일반 졸업 GPA1.75 강제"
+    ],
+    "unknown_or_conflicting_rule_policy": "추가확인 표시; 졸업가능 확정 금지"
+  },
+  "rules": [
+    {
+      "id": "UNI-MULTI-2025",
+      "group": "학교공통",
+      "scope": "2025학년도 신입학생부터; 정원외 외국인 유학생 제외",
+      "requirement": "다전공 1개 이상 필수. 복수·융합·부·마이크로·특화전공 또는 동일전공 내 세부전공 이수로 인정.",
+      "source_ids": [
+        "S04"
+      ],
+      "locator": "169쪽 학칙 제33조 제7항",
+      "notes": "단일전공 학점표의 숫자는 다전공 의무 면제를 뜻하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "SCE-THESIS",
+      "group": "컴퓨터공학부",
+      "scope": "컴퓨터공학부 내규 적용 학생",
+      "requirement": "졸업논문 제출. 캡스톤디자인1과 2를 순서대로 이수.",
+      "source_ids": [
+        "D01"
+      ],
+      "locator": "이미지 제2조 1~2항",
+      "notes": "2022 교과과정의 학수번호와 두 과목 동시수강 가능 여부는 별도 확인. AI·SW학 2026 개정으로 덮어쓰지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "SCE-IPP",
+      "group": "컴퓨터공학부",
+      "scope": "학교 장기현장실습 참여자 또는 IPP형 일학습병행 참여자",
+      "requirement": "장기현장실습 참여 학기의 캡스톤1/2 예외 및 종합보고서 대체. IPP 일학습병행 NCS교육의 캡스톤1 인정 경로.",
+      "source_ids": [
+        "D01"
+      ],
+      "locator": "이미지 제2조 3~4항",
+      "notes": "참여 종류·기간·학기와 승인내역을 확인. 모든 인턴십에 자동 면제하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "SCE-FOREIGN",
+      "group": "컴퓨터공학부",
+      "scope": "해당 내규 적용 외국인 유학생",
+      "requirement": "캡스톤1·2 선택 수강 및 프로젝트실습 종합보고서의 논문 대체 경로.",
+      "source_ids": [
+        "D01"
+      ],
+      "locator": "이미지 제2조 5항",
+      "notes": "",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "SCE-CREDIT-CHANGE",
+      "group": "컴퓨터공학부",
+      "scope": "AI·SW 개설 인정과목을 수강한 컴퓨터공학부 재학생",
+      "requirement": "학기 종료 후 일반선택을 전공선택으로 이수구분 변경 신청. 인정과목과 중복 금지 과목 대조.",
+      "source_ids": [
+        "D03",
+        "D04"
+      ],
+      "locator": "공지 본문 및 이미지 59행",
+      "notes": "예: AS007 자료구조와 NE203 자료구조 중복 금지. 수강·인정·중복 여부를 각각 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "AISW-THESIS-202609",
+      "group": "AI·SW학 및 계열",
+      "scope": "AI·SW학 또는 해당 계열 전공의 2026.09 개정 지침 적용 학생",
+      "requirement": "졸업논문 수강신청 및 심사 통과. 캡스톤1·2 프로젝트 팀 논문 또는 미이수자의 개별 논문 제출 경로.",
+      "source_ids": [
+        "D05",
+        "D06"
+      ],
+      "locator": "제2조 1·3항",
+      "notes": "캡스톤 두 과목의 같은 학기 수강은 불가. 소프트웨어 핵심과목 조건과 별도 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "AISW-CORE-소프트웨어",
+      "group": "소프트웨어",
+      "scope": "해당 전공 또는 트랙에 해당 현행 지침이 적용되는 경우",
+      "requirement": "핵심 교과목: AI·SW캡스톤디자인1, AI·SW캡스톤디자인2",
+      "source_ids": [
+        "D05",
+        "D06"
+      ],
+      "locator": "제2조 전공별 핵심 교과목 표",
+      "notes": "캡스톤의 일반적 논문 제출 선행 의무 삭제와 핵심과목 의무는 구별. 종전 PDF의 2023학번 유예를 현행판에 임의 추가하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "AISW-CORE-인공지능",
+      "group": "인공지능",
+      "scope": "해당 전공 또는 트랙에 해당 현행 지침이 적용되는 경우",
+      "requirement": "핵심 교과목: 딥러닝기초, 딥러닝응용",
+      "source_ids": [
+        "D05",
+        "D06"
+      ],
+      "locator": "제2조 전공별 핵심 교과목 표",
+      "notes": "캡스톤의 일반적 논문 제출 선행 의무 삭제와 핵심과목 의무는 구별. 종전 PDF의 2023학번 유예를 현행판에 임의 추가하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "AISW-CORE-데이터사이언스",
+      "group": "데이터사이언스",
+      "scope": "해당 전공 또는 트랙에 해당 현행 지침이 적용되는 경우",
+      "requirement": "핵심 교과목: 데이터사이언스입문, 데이터응용서비스",
+      "source_ids": [
+        "D05",
+        "D06"
+      ],
+      "locator": "제2조 전공별 핵심 교과목 표",
+      "notes": "캡스톤의 일반적 논문 제출 선행 의무 삭제와 핵심과목 의무는 구별. 종전 PDF의 2023학번 유예를 현행판에 임의 추가하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "AISW-CORE-지능형IoT",
+      "group": "지능형IoT",
+      "scope": "해당 전공 또는 트랙에 해당 현행 지침이 적용되는 경우",
+      "requirement": "핵심 교과목: AIoT설계입문, 자율지능IoT시스템",
+      "source_ids": [
+        "D05",
+        "D06"
+      ],
+      "locator": "제2조 전공별 핵심 교과목 표",
+      "notes": "캡스톤의 일반적 논문 제출 선행 의무 삭제와 핵심과목 의무는 구별. 종전 PDF의 2023학번 유예를 현행판에 임의 추가하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "AISW-CORE-XR콘텐츠",
+      "group": "XR콘텐츠",
+      "scope": "해당 전공 또는 트랙에 해당 현행 지침이 적용되는 경우",
+      "requirement": "핵심 교과목: XR콘텐츠입문, XR콘텐츠응용",
+      "source_ids": [
+        "D05",
+        "D06"
+      ],
+      "locator": "제2조 전공별 핵심 교과목 표",
+      "notes": "캡스톤의 일반적 논문 제출 선행 의무 삭제와 핵심과목 의무는 구별. 종전 PDF의 2023학번 유예를 현행판에 임의 추가하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "AISW-TOPCIT",
+      "group": "AI·SW학 및 계열",
+      "scope": "현행 AI·SW학·계열 지침 적용자",
+      "requirement": "TOPCIT 시험 응시. 지침상 2026년도 졸업예정자(2027.02 졸업)는 유예.",
+      "source_ids": [
+        "D05",
+        "D06"
+      ],
+      "locator": "제2조 2항",
+      "notes": "응시 조건이며 특정 점수 합격으로 변경 금지. 유예는 입학학번만으로 판단하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "AISW-ALTERNATIVE",
+      "group": "AI·SW학 및 계열",
+      "scope": "학교 현장실습 지원프로그램 또는 지정 특화전공 참여자",
+      "requirement": "현장실습 종합보고서 대체 또는 지정 특화전공 프로젝트의 팀 논문 경로.",
+      "source_ids": [
+        "D05",
+        "D06"
+      ],
+      "locator": "제2조 4~5항",
+      "notes": "2026.09 삭제 문구와 개정 문구 구분. 프로그램 이수·결과물·심사 필요.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "AISW-DOUBLE",
+      "group": "AI·SW학 및 계열",
+      "scope": "컴공+소프트웨어 등 복수전공 이수자",
+      "requirement": "각 전공의 졸업논문을 각각 신청. 프로젝트 논문과 교과목 학점 중복 인정은 별개.",
+      "source_ids": [
+        "D08",
+        "D05",
+        "D06"
+      ],
+      "locator": "D08 본문; D05·D06 제2조 6항",
+      "notes": "D05는 한 전공, D06은 제1전공 학점 인정 문구. 해당 소속의 지침 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "HSAD-CREDIT-2022",
+      "group": "미디어영상광고홍보",
+      "scope": "프로젝트 범위 중 2022학번; D09는 2011~2022 통합",
+      "requirement": "단일 60, 학부 내 복수 72, 타 전공 복수 36, 부전공 21. 공통·광고·영상 과목 구분 없이 최소학점 확인.",
+      "source_ids": [
+        "D09"
+      ],
+      "locator": "2쪽",
+      "notes": "단일의 최종 전공은 광고/영상 중 이수학점이 많은 전공, 동률이면 학생 선택.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "HSAD-CREDIT-2023",
+      "group": "미디어영상광고홍보",
+      "scope": "2023~2024 교육과정 적용자",
+      "requirement": "단일 공통9+전공51; 학부내 복수 공통6+전공69; 타전공 복수 이수하는 본전공생은 공통6+전공33.",
+      "source_ids": [
+        "D09"
+      ],
+      "locator": "3쪽",
+      "notes": "제2·동일계열·부전공과 공통 초과학점의 특례는 원문 조건별 적용.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "HSAD-CREDIT-2025",
+      "group": "미디어영상광고홍보",
+      "scope": "2025 이후 교육과정 적용자",
+      "requirement": "공통9+전공51 형태의 학위 이수 경로도 다전공 필수 조건을 함께 확인. 내부복수 및 외부복수는 별도 학점표.",
+      "source_ids": [
+        "D09",
+        "S04"
+      ],
+      "locator": "D09 4쪽; S04 169쪽",
+      "notes": "2025~2026 전과·편입 계열공통 수강 곤란 시 추가 전공학점 대체 조항은 개별 적용.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "HSAD-PASS",
+      "group": "미디어영상광고홍보",
+      "scope": "2026.03 논문 지침 및 해당 졸업학기 지침 적용 학생",
+      "requirement": "졸업논문 신청·지도교수 확인 후 1개 부문 높은 기준 충족 또는 서로 다른 2개 부문 낮은 기준을 동시에 충족.",
+      "source_ids": [
+        "D10",
+        "D11"
+      ],
+      "locator": "D10 1~2쪽",
+      "notes": "전통적 학위논문 작성 방식 폐지. 지도교수 부과 과제·제출은 D11도 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "HSAD-TOEIC-EXAMPLE",
+      "group": "미디어영상광고홍보",
+      "scope": "일반 기준 학생; 관련 언어 복수전공자는 별도 가중 기준",
+      "requirement": "1부문 TOEIC700, 2부문 TOEIC600은 다른 인정 부문 1개 동시 충족 필요. 영어 관련 복수전공자는 각각800/700.",
+      "source_ids": [
+        "D10"
+      ],
+      "locator": "1~2쪽 표",
+      "notes": "2부문 예: 일반 TOEIC600+한국사2급. 한국사학 복수전공자는 해당 한국사 대체 제외 조건 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "HSAD-VALIDITY-REUSE",
+      "group": "미디어영상광고홍보",
+      "scope": "D10의 성적·자격·공모전 증빙",
+      "requirement": "졸업학기말 기준 최근2년 이내 취득. 평생자격증은 예외. 한 자격증으로 EA·EM 두 논문 PASS 허용 사례.",
+      "source_ids": [
+        "D10"
+      ],
+      "locator": "1쪽 3항 및 두 표 하단",
+      "notes": "자격증별 예외·공모전 인원·수상등급은 원문과 교수회의 심사 확인. 타 학과에 이 중복 허용을 확대하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "GERMAN-ROUTE",
+      "group": "독일어문화",
+      "scope": "2026.07.01 지침 적용 학생",
+      "requirement": "졸업논문, 사전승인 IPP보고서, 괴테·텔크 A2 이상, 독일·유럽 문화 영상물 중 하나와 필수과목 이수.",
+      "source_ids": [
+        "D12"
+      ],
+      "locator": "1~2쪽",
+      "notes": "영상 세부기준 교수회의. 학기초 경로 제출·점검 및 심사 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "ENGLISH-ROUTE",
+      "group": "영미문화",
+      "scope": "2026-2 지침 적용 학생",
+      "requirement": "영어능력: TOEIC750/TOEFL iBT89/TEPS634 중 하나 또는 HE 원어민2+지정3 총5과목 중3과목 B 이상. 포트폴리오 별도.",
+      "source_ids": [
+        "D13"
+      ],
+      "locator": "1쪽",
+      "notes": "TEPS 점수는 원문 표기를 보존하며 신·구 체계 임의 변환 금지.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "ENGLISH-PORTFOLIO",
+      "group": "영미문화",
+      "scope": "일반 주전공 학생; 편입 동일",
+      "requirement": "역량계획, 전공행사4회 및 후기, 대면 개인상담2회 인증. 인정된 임원·학회 활동 예외가 있음.",
+      "source_ids": [
+        "D13"
+      ],
+      "locator": "1쪽",
+      "notes": "타전공 복수는 영어요건만; 외국인은 영어+행사 인증. 2026-2 최종본은 행사 미달 시 유예이며 종전 4과목 시험 대체로 자동 판정 금지.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "HISTORY-REQ",
+      "group": "한국사",
+      "scope": "2022학번 이후 해당 교육과정·개정 지침 적용자",
+      "requirement": "학술답사A~D 중복 없이4개, 적용 전공필수 및 이해진동지추모식, 졸업논문 과목 신청. 논문 작성 대신 시험 인증 경로.",
+      "source_ids": [
+        "D14"
+      ],
+      "locator": "1~4쪽",
+      "notes": "2022는 한국사학입문 제외, 기록학입문 포함 표. 신입생의 답사 동시수강 제한 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "HISTORY-CERT",
+      "group": "한국사",
+      "scope": "D14의 2025.05.28 개정 기준 적용자",
+      "requirement": "한국사검정1급(복수2급 이상) 및 한자4급/TOEIC550/JLPT4급/HSK2급 중1개.",
+      "source_ids": [
+        "D14"
+      ],
+      "locator": "3쪽",
+      "notes": "후속 조문에 복수 한국사1급 문구가 남아 있고 2023 제1전공학점36은 S03의33과 충돌. 확정 판정 전 확인.",
+      "status": "conflict_requires_confirmation"
+    },
+    {
+      "id": "PHILO-2022",
+      "group": "철학",
+      "scope": "2022학번; 해당 입학당시 내규 적용 확인",
+      "requirement": "철학의제문제, 철학개론, 철학여행1·2, 졸업논문 및 내규 논문작성법.",
+      "source_ids": [
+        "D15"
+      ],
+      "locator": "2쪽 학번별 표",
+      "notes": "부칙에 소급적용 금지와 교수회의 예외. 2023~2025는 과목표가 다름.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "PHILO-THESIS",
+      "group": "철학",
+      "scope": "해당 지침 적용자",
+      "requirement": "논문 통과 및 지도3회 이상. 사전승인 실습보고서 또는 교수회의 인정 공모전 대체 가능.",
+      "source_ids": [
+        "D15"
+      ],
+      "locator": "2~3쪽",
+      "notes": "전공변경·논문대체는 자동 인정하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "DIGITAL-OUTPUT",
+      "group": "디지털영상문화콘텐츠",
+      "scope": "2020학번 이후",
+      "requirement": "주전공은 논문·작품·평론 중2개; 타과 제2전공은 논문·작품 중1개. 지정 IPP 참여자는 논문·작품 중1개 경로.",
+      "source_ids": [
+        "D16"
+      ],
+      "locator": "1~2쪽 제3조",
+      "notes": "공모전·과목 대체는 교수회의 결정. 문서의 교양 최소 초과 불인정 문장은 상위 교양 상한 규칙과 충돌하는 오류 후보.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "KOREAN-ROUTE",
+      "group": "국어국문·한국어문학",
+      "scope": "D17 지침 적용 학생",
+      "requirement": "논문/한국어교육실습 기말보고서/지정 공인시험 중 경로 선택 + 답사 + 포트폴리오. 2023부터 고전작품의이해 추가.",
+      "source_ids": [
+        "D17",
+        "D35"
+      ],
+      "locator": "제2조",
+      "notes": "일반답사2회; 편입·3학년후 전과·복수·2023이후외국인1회; 2022까지외국인 답사 제외. 실습보고서 제출은 실습 교과 수강 필요.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "BUSINESS-ROUTE",
+      "group": "경영",
+      "scope": "경영학 주전공/복수전공; 졸업 당시 지침 적용",
+      "requirement": "주전공 논문 심사, 복수전공 시험 경로 및 승인된 면제. 경영의이해·회계의이해(구 과목 포함) 선이수.",
+      "source_ids": [
+        "D19",
+        "D20"
+      ],
+      "locator": "D19 2~6쪽",
+      "notes": "주전공 취업프로그램과 진로서류 확인. 누적 이노베이션0점은 논문 면제 제외 조건이며 보편적인 졸업탈락으로 바꾸지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "ITBUSINESS-SEMINAR",
+      "group": "IT경영",
+      "scope": "2026.09 현행 공지 적용자",
+      "requirement": "시험대체 교과와 별도로 IT경영세미나I·II 이수 및 보고서 필요. 복수전공 시간표 충돌은 신청 전 교수 상담·보고서 절차.",
+      "source_ids": [
+        "D22"
+      ],
+      "locator": "공지 본문",
+      "notes": "이수/면제 신청 및 지도교수 승인 확인. D21 최신 DOC의 전체 내용 확인 남음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "INTECON-2022",
+      "group": "국제경제",
+      "scope": "2022학번을 포함한 24학번 이전; 2025-1 이후 졸업시험 경로",
+      "requirement": "졸업시험 경로의 TOEIC+시험 동시 요구를 폐지하여 시험 합격 단일 기준. 2021부터 회계원리 준하는 과목 필수.",
+      "source_ids": [
+        "D24"
+      ],
+      "locator": "1·4쪽",
+      "notes": "2쪽 요약표의 TOEIC700을 부칙보다 우선하면 오판정. 2024학번 포함 여부는 원문 이전 문구로 추가 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "INTECON-OTHER",
+      "group": "국제경제",
+      "scope": "해당 졸업전형 트랙 신청자",
+      "requirement": "성적우수/취업·자격/시험/경제금융/무역경제 중 경로. 외국인 TOPIK4 대체는2026-1부터.",
+      "source_ids": [
+        "D24"
+      ],
+      "locator": "2~4쪽",
+      "notes": "과목 평균3.75, 과목8/10 선정과 대체승인은 원문 개정순서에 따라 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "ECON-ROUTE",
+      "group": "경제",
+      "scope": "경제학 2022-2 이후 학위 취득자 해당 지침",
+      "requirement": "성적우수/자격증/공기업·공무원/시험 트랙 중 경로 및 공통 필수. 2025-1부터 전필1개A0+전선1개A0 조건의 시험면제 조항.",
+      "source_ids": [
+        "D25"
+      ],
+      "locator": "졸업지침 2025.07.02 부칙",
+      "notes": "국제경제학 지침과 분리. 학번별 전공학점과 시험면제를 혼동하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "STATISTICS-ROUTE",
+      "group": "응용통계·빅데이터융합",
+      "scope": "2025-1부터 시행 지침 적용자",
+      "requirement": "논문 또는 영어·지정 자격증·심화과목 성적 중 대체. 심화6과목 중4개 이상 B0 이상. TOEIC750 등 어학 대체 표.",
+      "source_ids": [
+        "D26",
+        "D27"
+      ],
+      "locator": "D26 1쪽; D27 본문",
+      "notes": "대체자격 유효기간 확인. 복수전공 타 학과와 같은 자격증 사용 불가라는 공지 존재.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "FINMATH-ROUTE",
+      "group": "수리금융·금융공학",
+      "scope": "2026.02 금융공학 지침 적용자; 구 수리금융 적용관계 확인",
+      "requirement": "논문 또는 졸업시험. 시험5과목 중3과목 모두60 이상; A0 과목 또는 승인 자격증에 의한 과목면제 경로.",
+      "source_ids": [
+        "D31",
+        "D32",
+        "D36"
+      ],
+      "locator": "D36 2~3항; D32 현행 시험과목",
+      "notes": "논문은 지도교수 승인 및3인 심사2인 이상 합격. IPP 종합보고서 대체. 구2024 컴퓨터·영어 자격 예시는 현행 열거목록에서 빠져 자동 인정 금지. 면제 중복 한도 확인.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "SPORTS-COHORT",
+      "group": "특수체육",
+      "scope": "2022까지/2023부터 구분",
+      "requirement": "전공필수·NP419 이수. 2022까지 논문대체 시험은4과목 각각60 이상. 2023부터 지정 국가자격1개 조건.",
+      "source_ids": [
+        "D29"
+      ],
+      "locator": "1~3쪽",
+      "notes": "2023부터 자격 의무와 논문대체 문구의 적용을 함께 확인. 계절스포츠4회는 권고이며 필수 아님.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "HUMAN-GROUP",
+      "group": "휴먼서비스계열",
+      "scope": "2023부터 계열 입학생",
+      "requirement": "계열공통9 이상. 휴먼서비스의이해 및 사회와휴먼서비스A/B/C 중1개.",
+      "source_ids": [
+        "D28"
+      ],
+      "locator": "1~2쪽",
+      "notes": "2025편입·특수체육계열·특수체육편입 필수과목 예외. 특수체육은 공통9 유지. 2022에 소급 강제하지 않음.",
+      "status": "source_verified_applicability_check"
+    },
+    {
+      "id": "SOCIOLOGY-OLD",
+      "group": "사회학",
+      "scope": "구2020내규; 적용대상 문구1997이후 (편)입학생",
+      "requirement": "한국사회연구실습 및 콜로키움·워크샵 의무와 중복수강 제한이 기재됨.",
+      "source_ids": [
+        "D30"
+      ],
+      "locator": "2~4쪽",
+      "notes": "개편·현재 과목 개설·면제·후속지침 확인 전 과거 필수과목을 2022이후 학생에게 확정 적용하지 않음.",
+      "status": "current_applicability_pending"
+    }
+  ],
+  "grouping_warning": "조사 분류는 학적상 동일 전공/승계 관계의 인증이 아니다."
+}

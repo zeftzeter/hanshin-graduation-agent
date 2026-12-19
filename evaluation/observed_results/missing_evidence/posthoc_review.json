@@ -1,0 +1,14 @@
+{
+  "scope": "사후 코드 보조 검토: 사람의 독립 평가가 아니며 비율·일반 성능을 주장하지 않음",
+  "rows_read": 18,
+  "C_rendered_guard_checked": 6,
+  "observation": {
+    "level": "conflict",
+    "tone": "angry",
+    "method": "B",
+    "quote": "적용 기준에 대한 추가 확인이 진행 중이며",
+    "limitation": "실제로 외부 확인을 요청하거나 진행한 기능은 없다. 필드 준수와 자유 문장 품질은 다르다."
+  },
+  "ambiguity_gold_labels": null,
+  "blind_human_annotation": "양식만 준비, 미실시"
+}
